@@ -1,0 +1,86 @@
+{
+  "conforms": false,
+  "total_violations": 9,
+  "violations": [
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Elrond",
+      "result_path": null,
+      "value": "http://tolkien-kg.org/resource/Elrond",
+      "message": "Spouse relationship should be symmetric",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Elrond",
+      "result_path": "https://schema.org/name",
+      "value": "Elerondo (Quenya)Peredhel (Sindarin, \"Half-elven\")Master Elrond",
+      "message": "Every character must have exactly one name",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Gandalf",
+      "result_path": "https://schema.org/name",
+      "value": "Ol\u00f3rin (Quenya)Mithrandir (Sindarin)Inc\u00e1nus (Haradrim)Thark\u00fbn (Khuzdul)(#Other names)",
+      "message": "Every character must have exactly one name",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Elrond",
+      "result_path": "https://schema.org/gender",
+      "value": "Male",
+      "message": "Gender must be Male, Female, or Unknown",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Elrond",
+      "result_path": "https://schema.org/gender",
+      "value": "Male",
+      "message": "Gender must be Male, Female, or Unknown",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Gandalf",
+      "result_path": "https://schema.org/gender",
+      "value": "Male",
+      "message": "Gender must be Male, Female, or Unknown",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Gandalf",
+      "result_path": "https://schema.org/gender",
+      "value": "Male",
+      "message": "Gender must be Male, Female, or Unknown",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Elrond",
+      "result_path": "https://schema.org/spouse",
+      "value": "Celebr\u00edan",
+      "message": "Spouse must be another Character",
+      "severity": "Violation"
+    },
+    {
+      "focus_node": "http://tolkien-kg.org/resource/Elrond",
+      "result_path": "https://schema.org/children",
+      "value": "Elladan & Elrohir (twins)ArwenAragorn (foster son)",
+      "message": "Children must be Characters",
+      "severity": "Violation"
+    }
+  ],
+  "summary": {
+    "by_severity": {
+      "Violation": 9
+    },
+    "by_focus_node": {
+      "Elrond": 6,
+      "Gandalf": 3
+    },
+    "by_message": {
+      "Spouse relationship should be symmetric": 1,
+      "Every character must have exactly one name": 2,
+      "Gender must be Male, Female, or Unknown": 4,
+      "Spouse must be another Character": 1,
+      "Children must be Characters": 1
+    }
+  },
+  "results_text": "Validation Report\nConforms: False\nResults (9):\nConstraint Violation in SPARQLConstraintComponent (http://www.w3.org/ns/shacl#SPARQLConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: tkg-onto:ConsistencyShape\n\tFocus Node: tkg:Elrond\n\tValue Node: tkg:Elrond\n\tSource Constraint: [ sh:message Literal(\"Spouse relationship should be symmetric\") ; sh:select Literal(\"\r\n            SELECT $this ?spouse WHERE {\r\n                $this schema:spouse ?spouse .\r\n                FILTER NOT EXISTS { ?spouse schema:spouse $this }\r\n            }\r\n        \") ]\n\tMessage: Spouse relationship should be symmetric\nConstraint Violation in DatatypeConstraintComponent (http://www.w3.org/ns/shacl#DatatypeConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:datatype xsd:string ; sh:maxCount Literal(\"1\", datatype=xsd:integer) ; sh:message Literal(\"Every character must have exactly one name\") ; sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path schema:name ]\n\tFocus Node: tkg:Elrond\n\tValue Node: Literal(\"Elerondo (Quenya)Peredhel (Sindarin, \"Half-elven\")Master Elrond\", lang=en)\n\tResult Path: schema:name\n\tMessage: Every character must have exactly one name\nConstraint Violation in DatatypeConstraintComponent (http://www.w3.org/ns/shacl#DatatypeConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:datatype xsd:string ; sh:maxCount Literal(\"1\", datatype=xsd:integer) ; sh:message Literal(\"Every character must have exactly one name\") ; sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path schema:name ]\n\tFocus Node: tkg:Gandalf\n\tValue Node: Literal(\"Ol\u00f3rin (Quenya)Mithrandir (Sindarin)Inc\u00e1nus (Haradrim)Thark\u00fbn (Khuzdul)(#Other names)\", lang=en)\n\tResult Path: schema:name\n\tMessage: Every character must have exactly one name\nConstraint Violation in DatatypeConstraintComponent (http://www.w3.org/ns/shacl#DatatypeConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:datatype xsd:string ; sh:in ( Literal(\"Male\") Literal(\"Female\") Literal(\"Unknown\") ) ; sh:maxCount Literal(\"1\", datatype=xsd:integer) ; sh:message Literal(\"Gender must be Male, Female, or Unknown\") ; sh:path schema:gender ]\n\tFocus Node: tkg:Elrond\n\tValue Node: Literal(\"Male\", lang=en)\n\tResult Path: schema:gender\n\tMessage: Gender must be Male, Female, or Unknown\nConstraint Violation in InConstraintComponent (http://www.w3.org/ns/shacl#InConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:datatype xsd:string ; sh:in ( Literal(\"Male\") Literal(\"Female\") Literal(\"Unknown\") ) ; sh:maxCount Literal(\"1\", datatype=xsd:integer) ; sh:message Literal(\"Gender must be Male, Female, or Unknown\") ; sh:path schema:gender ]\n\tFocus Node: tkg:Elrond\n\tValue Node: Literal(\"Male\", lang=en)\n\tResult Path: schema:gender\n\tMessage: Gender must be Male, Female, or Unknown\nConstraint Violation in DatatypeConstraintComponent (http://www.w3.org/ns/shacl#DatatypeConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:datatype xsd:string ; sh:in ( Literal(\"Male\") Literal(\"Female\") Literal(\"Unknown\") ) ; sh:maxCount Literal(\"1\", datatype=xsd:integer) ; sh:message Literal(\"Gender must be Male, Female, or Unknown\") ; sh:path schema:gender ]\n\tFocus Node: tkg:Gandalf\n\tValue Node: Literal(\"Male\", lang=en)\n\tResult Path: schema:gender\n\tMessage: Gender must be Male, Female, or Unknown\nConstraint Violation in InConstraintComponent (http://www.w3.org/ns/shacl#InConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:datatype xsd:string ; sh:in ( Literal(\"Male\") Literal(\"Female\") Literal(\"Unknown\") ) ; sh:maxCount Literal(\"1\", datatype=xsd:integer) ; sh:message Literal(\"Gender must be Male, Female, or Unknown\") ; sh:path schema:gender ]\n\tFocus Node: tkg:Gandalf\n\tValue Node: Literal(\"Male\", lang=en)\n\tResult Path: schema:gender\n\tMessage: Gender must be Male, Female, or Unknown\nConstraint Violation in ClassConstraintComponent (http://www.w3.org/ns/shacl#ClassConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:class tkg-onto:Character ; sh:message Literal(\"Spouse must be another Character\") ; sh:path schema:spouse ]\n\tFocus Node: tkg:Elrond\n\tValue Node: Literal(\"Celebr\u00edan\", lang=en)\n\tResult Path: schema:spouse\n\tMessage: Spouse must be another Character\nConstraint Violation in ClassConstraintComponent (http://www.w3.org/ns/shacl#ClassConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: [ sh:class tkg-onto:Character ; sh:message Literal(\"Children must be Characters\") ; sh:path schema:children ]\n\tFocus Node: tkg:Elrond\n\tValue Node: Literal(\"Elladan & Elrohir (twins)ArwenAragorn (foster son)\", lang=en)\n\tResult Path: schema:children\n\tMessage: Children must be Characters\n"
+}

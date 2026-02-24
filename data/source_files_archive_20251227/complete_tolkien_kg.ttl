@@ -1,0 +1,426 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tkg: <http://tolkien-kg.org/resource/> .
+@prefix tkg-onto: <http://tolkien-kg.org/ontology/> .
+@prefix tkg-prop: <http://tolkien-kg.org/property/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tkg-onto:Adaptation a rdfs:Class ;
+    rdfs:label "Adaptation"@en ;
+    rdfs:subClassOf schema:CreativeWork .
+
+tkg-onto:Audiobook a rdfs:Class ;
+    rdfs:label "Audiobook"@en ;
+    rdfs:subClassOf schema:Audiobook .
+
+tkg-onto:Battle a rdfs:Class ;
+    rdfs:label "Battle"@en ;
+    rdfs:subClassOf schema:Event .
+
+tkg-onto:Character a rdfs:Class ;
+    rdfs:label "Character"@en ;
+    rdfs:subClassOf schema:Person .
+
+tkg-onto:Collectible a rdfs:Class ;
+    rdfs:label "Collectible"@en ;
+    rdfs:subClassOf schema:Product .
+
+tkg-onto:Episode a rdfs:Class ;
+    rdfs:label "Episode"@en ;
+    rdfs:subClassOf schema:TVEpisode .
+
+tkg-onto:Film a rdfs:Class ;
+    rdfs:label "Film"@en ;
+    rdfs:subClassOf schema:Movie .
+
+tkg-onto:Game a rdfs:Class ;
+    rdfs:label "Game"@en ;
+    rdfs:subClassOf schema:Game .
+
+tkg-onto:Item a rdfs:Class ;
+    rdfs:label "Item"@en ;
+    rdfs:subClassOf schema:Thing .
+
+tkg-onto:Kingdom a rdfs:Class ;
+    rdfs:label "Kingdom"@en ;
+    rdfs:subClassOf tkg-onto:Location .
+
+tkg-onto:Location a rdfs:Class ;
+    rdfs:label "Location"@en ;
+    rdfs:subClassOf schema:Place .
+
+tkg-onto:MusicWork a rdfs:Class ;
+    rdfs:label "Music Work"@en ;
+    rdfs:subClassOf schema:MusicRecording .
+
+tkg-onto:Race a rdfs:Class ;
+    rdfs:label "Race"@en ;
+    rdfs:subClassOf schema:Thing .
+
+tkg-onto:Timeline a rdfs:Class ;
+    rdfs:label "Timeline"@en ;
+    rdfs:subClassOf schema:Event .
+
+tkg-onto:Website a rdfs:Class ;
+    rdfs:label "Website"@en ;
+    rdfs:subClassOf schema:WebSite .
+
+tkg-prop:adaptationType a rdf:Property ;
+    rdfs:label "adaptation type"@en .
+
+tkg-prop:attendees a rdf:Property ;
+    rdfs:label "attendees"@en .
+
+tkg-prop:battleDate a rdf:Property ;
+    rdfs:label "battle date"@en .
+
+tkg-prop:boxOffice a rdf:Property ;
+    rdfs:label "box office"@en .
+
+tkg-prop:budget a rdf:Property ;
+    rdfs:label "budget"@en .
+
+tkg-prop:capital a rdf:Property ;
+    rdfs:label "capital"@en .
+
+tkg-prop:combatants a rdf:Property ;
+    rdfs:label "combatants"@en .
+
+tkg-prop:commanders a rdf:Property ;
+    rdfs:label "commanders"@en .
+
+tkg-prop:culture a rdf:Property ;
+    rdfs:label "culture"@en .
+
+tkg-prop:destroyed a rdf:Property ;
+    rdfs:label "destroyed"@en .
+
+tkg-prop:destruction a rdf:Property ;
+    rdfs:label "destruction"@en .
+
+tkg-prop:domain a rdf:Property ;
+    rdfs:label "domain"@en .
+
+tkg-prop:episodeNumber a rdf:Property ;
+    rdfs:label "episode number"@en .
+
+tkg-prop:events a rdf:Property ;
+    rdfs:label "events"@en .
+
+tkg-prop:founded a rdf:Property ;
+    rdfs:label "founded"@en .
+
+tkg-prop:height a rdf:Property ;
+    rdfs:label "height"@en .
+
+tkg-prop:homeland a rdf:Property ;
+    rdfs:label "homeland"@en .
+
+tkg-prop:house a rdf:Property ;
+    rdfs:label "house"@en .
+
+tkg-prop:inhabitants a rdf:Property ;
+    rdfs:label "inhabitants"@en .
+
+tkg-prop:itemType a rdf:Property ;
+    rdfs:label "item type"@en .
+
+tkg-prop:kindred a rdf:Property ;
+    rdfs:label "kindred"@en .
+
+tkg-prop:languageFamily a rdf:Property ;
+    rdfs:label "language family"@en .
+
+tkg-prop:languageType a rdf:Property ;
+    rdfs:label "language type"@en .
+
+tkg-prop:lifespan a rdf:Property ;
+    rdfs:label "lifespan"@en .
+
+tkg-prop:locationType a rdf:Property ;
+    rdfs:label "location type"@en .
+
+tkg-prop:material a rdf:Property ;
+    rdfs:label "material"@en .
+
+tkg-prop:narrator a rdf:Property ;
+    rdfs:label "narrator"@en .
+
+tkg-prop:origin a rdf:Property ;
+    rdfs:label "origin"@en .
+
+tkg-prop:outcome a rdf:Property ;
+    rdfs:label "outcome"@en .
+
+tkg-prop:owner a rdf:Property ;
+    rdfs:label "owner"@en .
+
+tkg-prop:participants a rdf:Property ;
+    rdfs:label "participants"@en .
+
+tkg-prop:purpose a rdf:Property ;
+    rdfs:label "purpose"@en .
+
+tkg-prop:race a rdf:Property ;
+    rdfs:label "race"@en ;
+    rdfs:domain tkg-onto:Character .
+
+tkg-prop:realm a rdf:Property ;
+    rdfs:label "realm"@en .
+
+tkg-prop:result a rdf:Property ;
+    rdfs:label "result"@en .
+
+tkg-prop:ruler a rdf:Property ;
+    rdfs:label "ruler"@en .
+
+tkg-prop:scale a rdf:Property ;
+    rdfs:label "scale"@en .
+
+tkg-prop:season a rdf:Property ;
+    rdfs:label "season"@en .
+
+tkg-prop:speakers a rdf:Property ;
+    rdfs:label "speakers"@en .
+
+tkg-prop:steed a rdf:Property ;
+    rdfs:label "steed"@en .
+
+tkg-prop:timePeriod a rdf:Property ;
+    rdfs:label "time period"@en .
+
+tkg-prop:titles a rdf:Property ;
+    rdfs:label "titles"@en .
+
+tkg-prop:type a rdf:Property ;
+    rdfs:label "type"@en .
+
+tkg-prop:weapon a rdf:Property ;
+    rdfs:label "weapon"@en .
+
+tkg-prop:writingSystem a rdf:Property ;
+    rdfs:label "writing system"@en .
+
+tkg: schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%2A> .
+
+<http://tolkien-kg.org/resource/-ath> schema:mainEntityOfPage <https://tolkiengateway.net/wiki/-ath> .
+
+<http://tolkien-kg.org/resource/-da> schema:mainEntityOfPage <https://tolkiengateway.net/wiki/-da> .
+
+<http://tolkien-kg.org/resource/-dil> schema:mainEntityOfPage <https://tolkiengateway.net/wiki/-dil> .
+
+<http://tolkien-kg.org/resource/-dor> schema:mainEntityOfPage <https://tolkiengateway.net/wiki/-dor> .
+
+<http://tolkien-kg.org/resource/-duin%C3%AB> schema:mainEntityOfPage <https://tolkiengateway.net/wiki/-duin%C3%AB> .
+
+<http://tolkien-kg.org/resource/-dur> schema:mainEntityOfPage <https://tolkiengateway.net/wiki/-dur> .
+
+tkg:A_Far_Green_Country a schema:Event ;
+    tkg-prop:characters "Gandalf, Pippin"@en ;
+    tkg-prop:event "Gandalf speaks to Pippin of death"@en ;
+    tkg-prop:film "The Lord of the Rings: The Return of the King"@en ;
+    tkg-prop:image "The Lord of the Rings - The Return of the King - Gandalf2.png"@en ;
+    tkg-prop:next "The Nazgûl and His Prey"@en ;
+    tkg-prop:number "49"@en ;
+    tkg-prop:previous "The Battle of the Pelennor Fields (scene)"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22A_Far_Green_Country%22> ;
+    schema:name "A Far Green Country"@en .
+
+tkg:A_Far_Green_Country_soundtrack a tkg-onto:MusicWork ;
+    tkg-prop:album "The Lord of the Rings: The Return of the King - The Complete Recordings"@en ;
+    tkg-prop:image "The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Complete_Recordings.jpg"@en ;
+    tkg-prop:next "Shieldmaiden of Rohan (soundtrack)"@en ;
+    tkg-prop:performer "Wikipedia:London Philharmonic Orchestra"@en ;
+    tkg-prop:previous "Dernhelm in Battle"@en ;
+    tkg-prop:spotify "https://open.spotify.com/track/1U5wqqEATmbCpSqADvSqy9"@en ;
+    tkg-prop:title "\"A Far Green Country\""@en ;
+    tkg-prop:track "Disc 3 Track 8"@en ;
+    schema:composer "Howard Shore"@en ;
+    schema:duration "1:27"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22A_Far_Green_Country%22_%28soundtrack%29> .
+
+tkg:Courage_Is_the_Best_Defense schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22Courage_Is_the_Best_Defense%22> .
+
+tkg:Dont_Be_Hasty_Master_Meriadoc a schema:Event ;
+    tkg-prop:film "The Lord of the Rings: The Two Towers"@en ;
+    tkg-prop:next "The Host of the Eldar"@en ;
+    tkg-prop:number "47 (extended)"@en ;
+    tkg-prop:previous "\"Where is the Horse and the Rider?\""@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22Don%27t_Be_Hasty_Master_Meriadoc%21%22> ;
+    schema:name "\"Don't Be Hasty Master Meriadoc!\""@en .
+
+tkg:For_Frodo a tkg-onto:MusicWork ;
+    tkg-prop:album "The Lord of the Rings: The Return of the King - The Complete Recordings"@en ;
+    tkg-prop:image "The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Complete_Recordings.jpg"@en ;
+    tkg-prop:next "Mount Doom (soundtrack)"@en ;
+    tkg-prop:performer "Wikipedia:London Philharmonic Orchestra, Wikipedia:Ben Del Maestro"@en ;
+    tkg-prop:previous "The Mouth of Sauron (soundtrack)"@en ;
+    tkg-prop:spotify "https://open.spotify.com/track/4g7Ithd2Fpoupsjs5sJxeR"@en ;
+    tkg-prop:subtitle "Featuring Ben Del Maestro"@en ;
+    tkg-prop:title "\"For Frodo\""@en ;
+    tkg-prop:track "Disc 3 Track 16"@en ;
+    tkg-prop:writer "Howard Shore, Philippa Boyens"@en ;
+    schema:composer "Howard Shore"@en ;
+    schema:duration "3:16"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22For_Frodo%22> .
+
+tkg:Hobbit_Dinner_in_Rotterdam a schema:Event ;
+    tkg-prop:event "Hobbit-maaltijd"@en ;
+    tkg-prop:gallery "the Hobbit-maaltijd"@en ;
+    tkg-prop:image "J.R.R. Tolkien - Rotterdam Hobbit Dinner (1958).jpg"@en ;
+    tkg-prop:participants "J.R.R. Tolkien"@en ;
+    schema:location "Wikipedia:Rotterdam, Netherlands"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22Hobbit_Dinner%22_in_Rotterdam> ;
+    schema:name "Hobbit Dinner,Hobbit Maaltijd,Hobbit Meal"@en ;
+    schema:startDate "1958"^^xsd:gYear .
+
+tkg:I_Cant_Carry_It_for_You_but_I_Can_Carry_You schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22I_Can%27t_Carry_It_for_You..._but_I_Can_Carry_You.%22> .
+
+tkg:My_dear_Ladies_10_June_1971 schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22My_dear_Ladies%22_10_June_1971> .
+
+tkg:No_More_Despair a schema:Event ;
+    tkg-prop:characters "Éowyn, Théoden"@en ;
+    tkg-prop:event "Éowyn and Théoden converse at Dunharrow"@en ;
+    tkg-prop:film "The Lord of the Rings: The Return of the King"@en ;
+    tkg-prop:image "The Lord of the Rings - The Return of the King - Théoden and Éowyn.jpg"@en ;
+    tkg-prop:next "Dwimorberg - The Haunted Mountain"@en ;
+    tkg-prop:number "25 (theatrical) 32 (extended)"@en ;
+    tkg-prop:previous "Aragorn Takes the Paths of the Dead"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22No_More_Despair%22> ;
+    schema:name "\"No More Despair\""@en .
+
+tkg:Something_Has_Gone_Crack a schema:Book ;
+    tkg-prop:date "23 September 2019"@en ;
+    tkg-prop:editor "Janet Brennan Croft and Annika Röttinger"@en ;
+    tkg-prop:followedby "Tolkien and the Classics"@en ;
+    tkg-prop:format "Paperback"@en ;
+    tkg-prop:illustrator "Matthias Fechner"@en ;
+    tkg-prop:image "Something Has Gone Crack.jpg"@en ;
+    tkg-prop:precededby "Sub-creating Arda"@en ;
+    tkg-prop:series "Cormarë Series"@en ;
+    tkg-prop:title "\"Something Has Gone Crack\"New Perspectives on J.R.R. Tolkien in the Great War"@en ;
+    schema:isbn "978-3-905703-41-2."@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22Something_Has_Gone_Crack%22> ;
+    schema:numberOfPages "383"@en ;
+    schema:publisher "Walking Tree Publishers"@en .
+
+tkg:The_Battle_for_Middle-earth_is_About_to_Begin a schema:Event ;
+    tkg-prop:characters "Gandalf, Aragorn, Legolas, Gimli, Théoden, Éomer Samwise Gamgee, Frodo Baggins"@en ;
+    tkg-prop:duration "01:39"@en ;
+    tkg-prop:event "Epilogue to the Battle of Helm's Deep Frodo and Sam discuss their role in the great tale as they journey towards Mordor."@en ;
+    tkg-prop:film "The Lord of the Rings: The Two Towers"@en ;
+    tkg-prop:next "Gollum's Plan"@en ;
+    tkg-prop:number "50 (theatrical) 65 (extended)"@en ;
+    tkg-prop:previous "Farewell to Faramir"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22The_Battle_for_Middle-earth_is_About_to_Begin%22> ;
+    schema:name "\"The Battle for Middle-earth is About to Begin\""@en .
+
+tkg:The_Deep_Breath_Before_the_Plunge a schema:Event ;
+    tkg-prop:characters "Pippin, Gandalf"@en ;
+    tkg-prop:event "Pippin and Gandalf discuss the coming battle"@en ;
+    tkg-prop:film "The Lord of the Rings: The Return of the King"@en ;
+    tkg-prop:image "The Lord of the Rings - The Return of the King - Pippin and Gandalf.png"@en ;
+    tkg-prop:next "Minas Morgul (scene)"@en ;
+    tkg-prop:number "10 (theatrical edition) 14 (extended edition)"@en ;
+    tkg-prop:previous "Cross-roads of the Fallen King"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22The_Deep_Breath_Before_the_Plunge%22> ;
+    schema:name "&#34;The Deep Breath Before the Plunge&#34;"@en .
+
+tkg:The_Eagles_are_Coming schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22The_Eagles_are_Coming%21%22> .
+
+tkg:Where_is_the_Horse_and_the_Rider a schema:Event ;
+    tkg-prop:characters "Théoden, Gamling"@en ;
+    tkg-prop:duration "01:47 (theatrical) 01:44 (extended)"@en ;
+    tkg-prop:event "Théoden prepares for battle."@en ;
+    tkg-prop:film "The Lord of the Rings: The Two Towers"@en ;
+    tkg-prop:image "The Lord of the Rings - The Two Towers - Théoden and Gamling.png"@en ;
+    tkg-prop:next "\"Don't Be Hasty Master Meriadoc!\""@en ;
+    tkg-prop:number "36 (theatrical) 46 (extended)"@en ;
+    tkg-prop:previous "The Glittering Caves"@en ;
+    schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22Where_is_the_Horse_and_the_Rider%3F%22> ;
+    schema:name "\"Where is the Horse and the Rider?\""@en .
+
+tkg:aranya schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%28a%29ranya> .
+
+tkg:burned_dwarf schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%22burned_dwarf%22> .
+
+tkg:hl%C3%B3k%C3%AB schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%28h%29l%C3%B3k%C3%AB> .
+
+tkg:ion schema:mainEntityOfPage <https://tolkiengateway.net/wiki/%28i%29on> .
+
+<https://tolkiengateway.net/wiki/%22A_Far_Green_Country%22> schema:about tkg:A_Far_Green_Country ;
+    schema:name "\"A Far Green Country\""@en .
+
+<https://tolkiengateway.net/wiki/%22A_Far_Green_Country%22_%28soundtrack%29> schema:about tkg:A_Far_Green_Country_soundtrack ;
+    schema:name "\"A Far Green Country\" (soundtrack)"@en .
+
+<https://tolkiengateway.net/wiki/%22Courage_Is_the_Best_Defense%22> schema:about tkg:Courage_Is_the_Best_Defense ;
+    schema:name "\"Courage Is the Best Defense\""@en .
+
+<https://tolkiengateway.net/wiki/%22Don%27t_Be_Hasty_Master_Meriadoc%21%22> schema:about tkg:Dont_Be_Hasty_Master_Meriadoc ;
+    schema:name "\"Don't Be Hasty Master Meriadoc!\""@en .
+
+<https://tolkiengateway.net/wiki/%22For_Frodo%22> schema:about tkg:For_Frodo ;
+    schema:name "\"For Frodo\""@en .
+
+<https://tolkiengateway.net/wiki/%22Hobbit_Dinner%22_in_Rotterdam> schema:about tkg:Hobbit_Dinner_in_Rotterdam ;
+    schema:name "\"Hobbit Dinner\" in Rotterdam"@en .
+
+<https://tolkiengateway.net/wiki/%22I_Can%27t_Carry_It_for_You..._but_I_Can_Carry_You.%22> schema:about tkg:I_Cant_Carry_It_for_You_but_I_Can_Carry_You ;
+    schema:name "\"I Can't Carry It for You... but I Can Carry You.\""@en .
+
+<https://tolkiengateway.net/wiki/%22My_dear_Ladies%22_10_June_1971> schema:about tkg:My_dear_Ladies_10_June_1971 ;
+    schema:name "\"My dear Ladies\" 10 June 1971"@en .
+
+<https://tolkiengateway.net/wiki/%22No_More_Despair%22> schema:about tkg:No_More_Despair ;
+    schema:name "\"No More Despair\""@en .
+
+<https://tolkiengateway.net/wiki/%22Something_Has_Gone_Crack%22> schema:about tkg:Something_Has_Gone_Crack ;
+    schema:name "\"Something Has Gone Crack\""@en .
+
+<https://tolkiengateway.net/wiki/%22The_Battle_for_Middle-earth_is_About_to_Begin%22> schema:about tkg:The_Battle_for_Middle-earth_is_About_to_Begin ;
+    schema:name "\"The Battle for Middle-earth is About to Begin\""@en .
+
+<https://tolkiengateway.net/wiki/%22The_Deep_Breath_Before_the_Plunge%22> schema:about tkg:The_Deep_Breath_Before_the_Plunge ;
+    schema:name "\"The Deep Breath Before the Plunge\""@en .
+
+<https://tolkiengateway.net/wiki/%22The_Eagles_are_Coming%21%22> schema:about tkg:The_Eagles_are_Coming ;
+    schema:name "\"The Eagles are Coming!\""@en .
+
+<https://tolkiengateway.net/wiki/%22Where_is_the_Horse_and_the_Rider%3F%22> schema:about tkg:Where_is_the_Horse_and_the_Rider ;
+    schema:name "\"Where is the Horse and the Rider?\""@en .
+
+<https://tolkiengateway.net/wiki/%22burned_dwarf%22> schema:about tkg:burned_dwarf ;
+    schema:name "\"burned dwarf\""@en .
+
+<https://tolkiengateway.net/wiki/%28a%29ranya> schema:about tkg:aranya ;
+    schema:name "(a)ranya"@en .
+
+<https://tolkiengateway.net/wiki/%28h%29l%C3%B3k%C3%AB> schema:about tkg:hl%C3%B3k%C3%AB ;
+    schema:name "(h)lókë"@en .
+
+<https://tolkiengateway.net/wiki/%28i%29on> schema:about tkg:ion ;
+    schema:name "(i)on"@en .
+
+<https://tolkiengateway.net/wiki/%2A> schema:about tkg: ;
+    schema:name "*"@en .
+
+<https://tolkiengateway.net/wiki/-ath> schema:about <http://tolkien-kg.org/resource/-ath> ;
+    schema:name "-ath"@en .
+
+<https://tolkiengateway.net/wiki/-da> schema:about <http://tolkien-kg.org/resource/-da> ;
+    schema:name "-da"@en .
+
+<https://tolkiengateway.net/wiki/-dil> schema:about <http://tolkien-kg.org/resource/-dil> ;
+    schema:name "-dil"@en .
+
+<https://tolkiengateway.net/wiki/-dor> schema:about <http://tolkien-kg.org/resource/-dor> ;
+    schema:name "-dor"@en .
+
+<https://tolkiengateway.net/wiki/-duin%C3%AB> schema:about <http://tolkien-kg.org/resource/-duin%C3%AB> ;
+    schema:name "-duinë"@en .
+
+<https://tolkiengateway.net/wiki/-dur> schema:about <http://tolkien-kg.org/resource/-dur> ;
+    schema:name "-dur"@en .
+

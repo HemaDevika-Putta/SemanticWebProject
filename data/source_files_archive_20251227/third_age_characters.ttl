@@ -1,0 +1,434 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tkg: <http://tolkien-kg.org/resource/> .
+@prefix tkg-onto: <http://tolkien-kg.org/ontology/> .
+@prefix tkg-prop: <http://tolkien-kg.org/property/> .
+@prefix tolkien-gateway: <https://tolkiengateway.net/wiki/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tkg-onto:Adaptation a rdfs:Class ;
+    rdfs:label "Adaptation"@en ;
+    rdfs:subClassOf schema:CreativeWork .
+
+tkg-onto:Audiobook a rdfs:Class ;
+    rdfs:label "Audiobook"@en ;
+    rdfs:subClassOf schema:Audiobook .
+
+tkg-onto:Battle a rdfs:Class ;
+    rdfs:label "Battle"@en ;
+    rdfs:subClassOf schema:Event .
+
+tkg-onto:Character a rdfs:Class ;
+    rdfs:label "Character"@en ;
+    rdfs:subClassOf schema:Person .
+
+tkg-onto:Collectible a rdfs:Class ;
+    rdfs:label "Collectible"@en ;
+    rdfs:subClassOf schema:Product .
+
+tkg-onto:Episode a rdfs:Class ;
+    rdfs:label "Episode"@en ;
+    rdfs:subClassOf schema:TVEpisode .
+
+tkg-onto:Film a rdfs:Class ;
+    rdfs:label "Film"@en ;
+    rdfs:subClassOf schema:Movie .
+
+tkg-onto:Game a rdfs:Class ;
+    rdfs:label "Game"@en ;
+    rdfs:subClassOf schema:Game .
+
+tkg-onto:Item a rdfs:Class ;
+    rdfs:label "Item"@en ;
+    rdfs:subClassOf schema:Thing .
+
+tkg-onto:Kingdom a rdfs:Class ;
+    rdfs:label "Kingdom"@en ;
+    rdfs:subClassOf tkg-onto:Location .
+
+tkg-onto:Location a rdfs:Class ;
+    rdfs:label "Location"@en ;
+    rdfs:subClassOf schema:Place .
+
+tkg-onto:MusicWork a rdfs:Class ;
+    rdfs:label "Music Work"@en ;
+    rdfs:subClassOf schema:MusicRecording .
+
+tkg-onto:Race a rdfs:Class ;
+    rdfs:label "Race"@en ;
+    rdfs:subClassOf schema:Thing .
+
+tkg-onto:Timeline a rdfs:Class ;
+    rdfs:label "Timeline"@en ;
+    rdfs:subClassOf schema:Event .
+
+tkg-onto:Website a rdfs:Class ;
+    rdfs:label "Website"@en ;
+    rdfs:subClassOf schema:WebSite .
+
+tkg-prop:adaptationType a rdf:Property ;
+    rdfs:label "adaptation type"@en .
+
+tkg-prop:attendees a rdf:Property ;
+    rdfs:label "attendees"@en .
+
+tkg-prop:battleDate a rdf:Property ;
+    rdfs:label "battle date"@en .
+
+tkg-prop:boxOffice a rdf:Property ;
+    rdfs:label "box office"@en .
+
+tkg-prop:budget a rdf:Property ;
+    rdfs:label "budget"@en .
+
+tkg-prop:capital a rdf:Property ;
+    rdfs:label "capital"@en .
+
+tkg-prop:combatants a rdf:Property ;
+    rdfs:label "combatants"@en .
+
+tkg-prop:commanders a rdf:Property ;
+    rdfs:label "commanders"@en .
+
+tkg-prop:culture a rdf:Property ;
+    rdfs:label "culture"@en .
+
+tkg-prop:destroyed a rdf:Property ;
+    rdfs:label "destroyed"@en .
+
+tkg-prop:destruction a rdf:Property ;
+    rdfs:label "destruction"@en .
+
+tkg-prop:domain a rdf:Property ;
+    rdfs:label "domain"@en .
+
+tkg-prop:episodeNumber a rdf:Property ;
+    rdfs:label "episode number"@en .
+
+tkg-prop:events a rdf:Property ;
+    rdfs:label "events"@en .
+
+tkg-prop:founded a rdf:Property ;
+    rdfs:label "founded"@en .
+
+tkg-prop:height a rdf:Property ;
+    rdfs:label "height"@en .
+
+tkg-prop:homeland a rdf:Property ;
+    rdfs:label "homeland"@en .
+
+tkg-prop:house a rdf:Property ;
+    rdfs:label "house"@en .
+
+tkg-prop:inhabitants a rdf:Property ;
+    rdfs:label "inhabitants"@en .
+
+tkg-prop:itemType a rdf:Property ;
+    rdfs:label "item type"@en .
+
+tkg-prop:kindred a rdf:Property ;
+    rdfs:label "kindred"@en .
+
+tkg-prop:languageFamily a rdf:Property ;
+    rdfs:label "language family"@en .
+
+tkg-prop:languageType a rdf:Property ;
+    rdfs:label "language type"@en .
+
+tkg-prop:lifespan a rdf:Property ;
+    rdfs:label "lifespan"@en .
+
+tkg-prop:locationType a rdf:Property ;
+    rdfs:label "location type"@en .
+
+tkg-prop:material a rdf:Property ;
+    rdfs:label "material"@en .
+
+tkg-prop:narrator a rdf:Property ;
+    rdfs:label "narrator"@en .
+
+tkg-prop:origin a rdf:Property ;
+    rdfs:label "origin"@en .
+
+tkg-prop:outcome a rdf:Property ;
+    rdfs:label "outcome"@en .
+
+tkg-prop:owner a rdf:Property ;
+    rdfs:label "owner"@en .
+
+tkg-prop:participants a rdf:Property ;
+    rdfs:label "participants"@en .
+
+tkg-prop:purpose a rdf:Property ;
+    rdfs:label "purpose"@en .
+
+tkg-prop:race a rdf:Property ;
+    rdfs:label "race"@en ;
+    rdfs:domain tkg-onto:Character .
+
+tkg-prop:realm a rdf:Property ;
+    rdfs:label "realm"@en .
+
+tkg-prop:result a rdf:Property ;
+    rdfs:label "result"@en .
+
+tkg-prop:ruler a rdf:Property ;
+    rdfs:label "ruler"@en .
+
+tkg-prop:scale a rdf:Property ;
+    rdfs:label "scale"@en .
+
+tkg-prop:season a rdf:Property ;
+    rdfs:label "season"@en .
+
+tkg-prop:speakers a rdf:Property ;
+    rdfs:label "speakers"@en .
+
+tkg-prop:steed a rdf:Property ;
+    rdfs:label "steed"@en .
+
+tkg-prop:timePeriod a rdf:Property ;
+    rdfs:label "time period"@en .
+
+tkg-prop:titles a rdf:Property ;
+    rdfs:label "titles"@en .
+
+tkg-prop:type a rdf:Property ;
+    rdfs:label "type"@en .
+
+tkg-prop:weapon a rdf:Property ;
+    rdfs:label "weapon"@en .
+
+tkg-prop:writingSystem a rdf:Property ;
+    rdfs:label "writing system"@en .
+
+tkg:Adalbert_Bolger a tkg-onto:Character ;
+    tkg-prop:age "96"@en ;
+    tkg-prop:family "Bolger Family"@en ;
+    tkg-prop:location "Budgeford"@en ;
+    tkg-prop:parentage "Rudibert Bolger and Amethyst Hornblower"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    schema:children "Filibert Bolger"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adalbert_Bolger ;
+    schema:name "Adalbert Bolger"@en ;
+    schema:spouse "Gerda Boffin"@en .
+
+tkg:Adaldrida_Bolger a tkg-onto:Character ;
+    tkg-prop:family "Bolger Family"@en ;
+    tkg-prop:location "Buckland"@en ;
+    tkg-prop:parentage "Gundahar Bolger and Dina Diggle"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    tkg-prop:siblings "Adalgar Bolger"@en ;
+    schema:children "Gorbadoc Brandybuck and Orgulas Brandybuck"@en ;
+    schema:gender "Female"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adaldrida_Bolger ;
+    schema:name "Adaldrida Bolger"@en ;
+    schema:spouse "Marmadoc Brandybuck"@en .
+
+tkg:Adalgar_Bolger a tkg-onto:Character ;
+    tkg-prop:age "99"@en ;
+    tkg-prop:family "Bolger Family"@en ;
+    tkg-prop:location "Budgeford"@en ;
+    tkg-prop:parentage "Gundahar Bolger and Dina Diggle"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    tkg-prop:siblings "Adaldrida Bolger"@en ;
+    schema:children "Rudigar Bolger, Rudibert Bolger and Ruby Bolger"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adalgar_Bolger ;
+    schema:name "Adalgar Bolger"@en .
+
+tkg:Adalgrim_Took a tkg-onto:Character ;
+    tkg-prop:age "102"@en ;
+    tkg-prop:family "Took Family"@en ;
+    tkg-prop:location "Great Smials"@en ;
+    tkg-prop:parentage "Hildigrim Took and Rosa Baggins"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    schema:children "Paladin Took II and Esmeralda Took"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adalgrim_Took ;
+    schema:name "Adalgrim Took"@en .
+
+tkg:Adam_Hornblower a tkg-onto:Character ;
+    tkg-prop:family "Hornblower"@en ;
+    tkg-prop:location "Hobbiton"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    tkg-prop:position "Smith"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adam_Hornblower ;
+    schema:name "Adam Hornblower"@en .
+
+tkg:Adamanta_Chubb a tkg-onto:Character ;
+    tkg-prop:caption "Adamanta Chubb - Detail by Miriam Ellis"@en ;
+    tkg-prop:family "Chubb Family"@en ;
+    tkg-prop:image "Miriam Ellis - Adamanta Chubb.jpg"@en ;
+    tkg-prop:location "Tookland"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    schema:birthDate "Around"^^xsd:string ;
+    schema:children "Isengrim Took III, Hildigard Took, Isumbras Took IV, Hildigrim Took, Isembold Took, Hildifons Took, Isembard Took, Hildibrand Took, Belladonna Took, Donnamira Took, Mirabella Took and Isengar Took"@en ;
+    schema:deathDate "After"^^xsd:string ;
+    schema:gender "Female"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adamanta_Chubb ;
+    schema:name "Adamanta Chubb"@en ;
+    schema:spouse "Gerontius Took"@en .
+
+tkg:Adelard_Took a tkg-onto:Character ;
+    tkg-prop:age "95"@en ;
+    tkg-prop:caption "Adelard Took from The Lord of the Rings Online"@en ;
+    tkg-prop:family "Took Family"@en ;
+    tkg-prop:image "The Lord of the Rings Online - Adelard Took.jpg"@en ;
+    tkg-prop:parentage "Flambard Took"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    schema:children "Reginard Took, Everard Took, 2 daughters"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adelard_Took ;
+    schema:name "Adelard Took"@en .
+
+tkg:Adrahil a tkg-onto:Character ;
+    tkg-prop:age "93"@en ;
+    tkg-prop:house "House of Dol Amroth"@en ;
+    tkg-prop:parentage "Angelimir"@en ;
+    tkg-prop:people "Gondorians"@en ;
+    tkg-prop:rule "- (33 years)"@en ;
+    tkg-prop:titles "Princes of Dol Amroth"@en ;
+    schema:children "Ivriniel, Finduilas (wife of Denethor) and Imrahil"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adrahil ;
+    schema:name "Adrahil"@en .
+
+tkg:Adrahil_Captain_of_the_Left_Wing a tkg-onto:Character ;
+    tkg-prop:language "Westron"@en ;
+    tkg-prop:location "Gondor"@en ;
+    tkg-prop:people "Gondorians"@en ;
+    tkg-prop:titles "Captain of the Left Wing"@en ;
+    schema:birthDate "Before"^^xsd:string ;
+    schema:children "Probably an ancestor of ImrazôrHis family associations and his dates both imply that he was Imrazôr's father, but Tolkien never explicitly makes the connection. The dating is consistent with Adrahil being the father of Imrazôr, and hence Galador's grandfather, but the evidence on this point is slim."@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Adrahil_%28Captain_of_the_Left_Wing%29 ;
+    schema:name "Adrahil"@en .
+
+tkg:Aglahad a tkg-onto:Character ;
+    tkg-prop:age "105"@en ;
+    tkg-prop:house "House of Dol Amroth"@en ;
+    tkg-prop:language "Westron"@en ;
+    tkg-prop:location "Gondor"@en ;
+    tkg-prop:people "Gondorians"@en ;
+    tkg-prop:rule "- (33 years)"@en ;
+    tkg-prop:titles "Princes of Dol Amroth"@en ;
+    schema:children "Angelimir"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Aglahad ;
+    schema:name "Aglahad"@en .
+
+tkg:Aldamir a tkg-onto:Character ;
+    tkg-prop:age "210"@en ;
+    tkg-prop:caption "\"Aldamir of Gondor\" by :Category:Images by Matěj Čadil"@en ;
+    tkg-prop:image "Matěj_Čadil_-_Aldamir_of_Gondor.jpg"@en ;
+    tkg-prop:location "Gondor"@en ;
+    tkg-prop:parentage "Eldacar (King of Gondor)"@en ;
+    tkg-prop:people "Gondorians"@en ;
+    tkg-prop:rule "- (50 years)"@en ;
+    tkg-prop:siblings "Ornendil"@en ;
+    tkg-prop:titles "Kings of Gondor"@en ;
+    schema:children "Hyarmendacil II"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Aldamir ;
+    schema:name "Aldamir"@en .
+
+tkg:Aldor a tkg-onto:Character ;
+    tkg-prop:caption "\"The House of Eorl - Aldor the Old\" by Lída Holubová"@en ;
+    tkg-prop:house "House of Eorl"@en ;
+    tkg-prop:image "Lída Holubová - The House of Eorl - Aldor the Old.jpg"@en ;
+    tkg-prop:language "Rohanese and Westron"@en ;
+    tkg-prop:location "Rohan"@en ;
+    tkg-prop:parentage "Brego"@en ;
+    tkg-prop:people "Rohirrim"@en ;
+    tkg-prop:rule "– (75 years)"@en ;
+    tkg-prop:siblings "Baldor and Eofor"@en ;
+    tkg-prop:titles "Kings of Rohan"@en ;
+    schema:children "Three unnamed daughters, Fréa"@en ;
+    schema:deathDate "(aged 101)"^^xsd:string ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Aldor ;
+    schema:name "\"the Old\""@en .
+
+tkg:Alfrida_of_the_Yale a tkg-onto:Character ;
+    tkg-prop:location "The YaleBudgeford"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    schema:birthDate "c."^^xsd:string ;
+    schema:children "Gundahar Bolger, Rudolph Bolger and Gundahad Bolger"@en ;
+    schema:gender "Female"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Alfrida_of_the_Yale ;
+    schema:name "Alfrida Bolger"@en ;
+    schema:spouse "Gundolpho Bolger"@en .
+
+tkg:Alphros a tkg-onto:Character ;
+    tkg-prop:age "99"@en ;
+    tkg-prop:house "House of Dol Amroth"@en ;
+    tkg-prop:language "Westron"@en ;
+    tkg-prop:location "Gondor"@en ;
+    tkg-prop:parentage "Elphir"@en ;
+    tkg-prop:people "Gondorians"@en ;
+    tkg-prop:rule "- (28 years)"@en ;
+    tkg-prop:titles "Princes of Dol Amroth"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Alphros ;
+    schema:name "Alphros"@en .
+
+tkg:Amaranth_Brandybuck a tkg-onto:Character ;
+    tkg-prop:age "94"@en ;
+    tkg-prop:family "Brandybuck Family"@en ;
+    tkg-prop:location "Buckland"@en ;
+    tkg-prop:parentage "Gorbadoc Brandybuck and Mirabella Took"@en ;
+    tkg-prop:people "Hobbits"@en ;
+    tkg-prop:siblings "Rorimac Brandybuck, Saradas Brandybuck, Dodinas Brandybuck, Asphodel Brandybuck, Dinodas Brandybuck, Primula Brandybuck"@en ;
+    schema:gender "Female"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Amaranth_Brandybuck ;
+    schema:name "Amaranth Brandybuck"@en .
+
+tolkien-gateway:Adalbert_Bolger schema:about tkg:Adalbert_Bolger ;
+    schema:name "Adalbert Bolger"@en .
+
+tolkien-gateway:Adaldrida_Bolger schema:about tkg:Adaldrida_Bolger ;
+    schema:name "Adaldrida Bolger"@en .
+
+tolkien-gateway:Adalgar_Bolger schema:about tkg:Adalgar_Bolger ;
+    schema:name "Adalgar Bolger"@en .
+
+tolkien-gateway:Adalgrim_Took schema:about tkg:Adalgrim_Took ;
+    schema:name "Adalgrim Took"@en .
+
+tolkien-gateway:Adam_Hornblower schema:about tkg:Adam_Hornblower ;
+    schema:name "Adam Hornblower"@en .
+
+tolkien-gateway:Adamanta_Chubb schema:about tkg:Adamanta_Chubb ;
+    schema:name "Adamanta Chubb"@en .
+
+tolkien-gateway:Adelard_Took schema:about tkg:Adelard_Took ;
+    schema:name "Adelard Took"@en .
+
+tolkien-gateway:Adrahil schema:about tkg:Adrahil ;
+    schema:name "Adrahil"@en .
+
+tolkien-gateway:Adrahil_%28Captain_of_the_Left_Wing%29 schema:about tkg:Adrahil_Captain_of_the_Left_Wing ;
+    schema:name "Adrahil (Captain of the Left Wing)"@en .
+
+tolkien-gateway:Aglahad schema:about tkg:Aglahad ;
+    schema:name "Aglahad"@en .
+
+tolkien-gateway:Aldamir schema:about tkg:Aldamir ;
+    schema:name "Aldamir"@en .
+
+tolkien-gateway:Aldor schema:about tkg:Aldor ;
+    schema:name "Aldor"@en .
+
+tolkien-gateway:Alfrida_of_the_Yale schema:about tkg:Alfrida_of_the_Yale ;
+    schema:name "Alfrida of the Yale"@en .
+
+tolkien-gateway:Alphros schema:about tkg:Alphros ;
+    schema:name "Alphros"@en .
+
+tolkien-gateway:Amaranth_Brandybuck schema:about tkg:Amaranth_Brandybuck ;
+    schema:name "Amaranth Brandybuck"@en .
+

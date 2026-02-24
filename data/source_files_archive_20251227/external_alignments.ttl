@@ -1,0 +1,90 @@
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix tkg: <http://tolkien-kg.org/resource/> .
+
+tkg:Aragorn owl:sameAs dbr:Aragorn ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Aragorn> .
+
+tkg:Boromir owl:sameAs dbr:Boromir ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Boromir> .
+
+tkg:Elrond owl:sameAs dbr:Elrond ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Elrond> .
+
+tkg:Frodo owl:sameAs dbr:Frodo_Baggins ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Frodo_Baggins> .
+
+tkg:Galadriel owl:sameAs dbr:Galadriel ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Galadriel> .
+
+tkg:Gandalf owl:sameAs dbr:Gandalf ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gandalf> .
+
+tkg:Gimli owl:sameAs dbr:Gimli_\(Middle-earth\) ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gimli_(Middle-earth)> .
+
+tkg:Gondor owl:sameAs dbr:Gondor ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gondor> .
+
+tkg:Legolas owl:sameAs dbr:Legolas ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Legolas> .
+
+tkg:Minas_Tirith owl:sameAs dbr:Minas_Tirith ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Minas_Tirith> .
+
+tkg:Mordor owl:sameAs dbr:Mordor ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Mordor> .
+
+tkg:Rivendell owl:sameAs dbr:Rivendell ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rivendell> .
+
+tkg:Rohan owl:sameAs dbr:Rohan_\(Middle-earth\) ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rohan_(Middle-earth)> .
+
+tkg:Shire owl:sameAs dbr:Shire_\(Middle-earth\) ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Shire_(Middle-earth)> .
+
+tkg:The_Hobbit owl:sameAs dbr:The_Hobbit ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Hobbit> .
+
+tkg:The_Lord_of_the_Rings owl:sameAs dbr:The_Lord_of_the_Rings ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Lord_of_the_Rings> .
+
+tkg:The_Silmarillion owl:sameAs dbr:The_Silmarillion ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Silmarillion> .
+
+dbr:Aragorn foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Aragorn> .
+
+dbr:Boromir foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Boromir> .
+
+dbr:Elrond foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Elrond> .
+
+dbr:Frodo_Baggins foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Frodo_Baggins> .
+
+dbr:Galadriel foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Galadriel> .
+
+dbr:Gandalf foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gandalf> .
+
+dbr:Gimli_\(Middle-earth\) foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gimli_(Middle-earth)> .
+
+dbr:Gondor foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gondor> .
+
+dbr:Legolas foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Legolas> .
+
+dbr:Minas_Tirith foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Minas_Tirith> .
+
+dbr:Mordor foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Mordor> .
+
+dbr:Rivendell foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rivendell> .
+
+dbr:Rohan_\(Middle-earth\) foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rohan_(Middle-earth)> .
+
+dbr:Shire_\(Middle-earth\) foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Shire_(Middle-earth)> .
+
+dbr:The_Hobbit foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Hobbit> .
+
+dbr:The_Lord_of_the_Rings foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Lord_of_the_Rings> .
+
+dbr:The_Silmarillion foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Silmarillion> .
+

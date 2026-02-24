@@ -1,0 +1,53 @@
+@prefix tkg: <http://tolkien-kg.org/resource/> .
+@prefix tkg-onto: <http://tolkien-kg.org/ontology/> .
+@prefix tkg-prop: <http://tolkien-kg.org/property/> .
+@prefix schema: <https://schema.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Tolkien Knowledge Graph Ontology Classes
+
+tkg-onto:Entity a owl:Class ;
+    rdfs:label "Entity" ;
+    rdfs:comment "Base class for all entities in the Tolkien Knowledge Graph" .
+
+tkg-onto:Character a owl:Class ;
+    rdfs:label "Character" ;
+    rdfs:comment "A character, person, or being in Tolkien's works" ;
+    rdfs:subClassOf tkg-onto:Entity .
+
+tkg-onto:Location a owl:Class ;
+    rdfs:label "Location" ;
+    rdfs:comment "A place, region, or geographical location in Middle-earth" ;
+    rdfs:subClassOf tkg-onto:Entity .
+
+tkg-onto:Item a owl:Class ;
+    rdfs:label "Item" ;
+    rdfs:comment "An artifact, weapon, or object in Tolkien's works" ;
+    rdfs:subClassOf tkg-onto:Entity .
+
+tkg-onto:People a owl:Class ;
+    rdfs:label "People" ;
+    rdfs:comment "A race, people, or ethnic group in Middle-earth" ;
+    rdfs:subClassOf tkg-onto:Entity .
+
+# Properties
+tkg-prop:race a owl:ObjectProperty ;
+    rdfs:label "race" ;
+    rdfs:comment "The race or species of a character" ;
+    rdfs:domain tkg-onto:Character ;
+    rdfs:range tkg-onto:People .
+
+tkg-prop:realm a owl:ObjectProperty ;
+    rdfs:label "realm" ;
+    rdfs:comment "The realm or kingdom associated with an entity" ;
+    rdfs:domain tkg-onto:Entity ;
+    rdfs:range tkg-onto:Location .
+
+tkg-prop:weapon a owl:ObjectProperty ;
+    rdfs:label "weapon" ;
+    rdfs:comment "A weapon wielded by a character" ;
+    rdfs:domain tkg-onto:Character ;
+    rdfs:range tkg-onto:Item .

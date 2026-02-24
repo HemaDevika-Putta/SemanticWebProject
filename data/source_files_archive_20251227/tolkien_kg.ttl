@@ -1,0 +1,263 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tkg: <http://tolkien-kg.org/resource/> .
+@prefix tkg-onto: <http://tolkien-kg.org/ontology/> .
+@prefix tkg-prop: <http://tolkien-kg.org/property/> .
+@prefix tolkien-gateway: <https://tolkiengateway.net/wiki/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tkg-onto:Adaptation a rdfs:Class ;
+    rdfs:label "Adaptation"@en ;
+    rdfs:subClassOf schema:CreativeWork .
+
+tkg-onto:Audiobook a rdfs:Class ;
+    rdfs:label "Audiobook"@en ;
+    rdfs:subClassOf schema:Audiobook .
+
+tkg-onto:Battle a rdfs:Class ;
+    rdfs:label "Battle"@en ;
+    rdfs:subClassOf schema:Event .
+
+tkg-onto:Character a rdfs:Class ;
+    rdfs:label "Character"@en ;
+    rdfs:subClassOf schema:Person .
+
+tkg-onto:Collectible a rdfs:Class ;
+    rdfs:label "Collectible"@en ;
+    rdfs:subClassOf schema:Product .
+
+tkg-onto:Episode a rdfs:Class ;
+    rdfs:label "Episode"@en ;
+    rdfs:subClassOf schema:TVEpisode .
+
+tkg-onto:Film a rdfs:Class ;
+    rdfs:label "Film"@en ;
+    rdfs:subClassOf schema:Movie .
+
+tkg-onto:Game a rdfs:Class ;
+    rdfs:label "Game"@en ;
+    rdfs:subClassOf schema:Game .
+
+tkg-onto:Item a rdfs:Class ;
+    rdfs:label "Item"@en ;
+    rdfs:subClassOf schema:Thing .
+
+tkg-onto:Kingdom a rdfs:Class ;
+    rdfs:label "Kingdom"@en ;
+    rdfs:subClassOf tkg-onto:Location .
+
+tkg-onto:Location a rdfs:Class ;
+    rdfs:label "Location"@en ;
+    rdfs:subClassOf schema:Place .
+
+tkg-onto:MusicWork a rdfs:Class ;
+    rdfs:label "Music Work"@en ;
+    rdfs:subClassOf schema:MusicRecording .
+
+tkg-onto:Race a rdfs:Class ;
+    rdfs:label "Race"@en ;
+    rdfs:subClassOf schema:Thing .
+
+tkg-onto:Timeline a rdfs:Class ;
+    rdfs:label "Timeline"@en ;
+    rdfs:subClassOf schema:Event .
+
+tkg-onto:Website a rdfs:Class ;
+    rdfs:label "Website"@en ;
+    rdfs:subClassOf schema:WebSite .
+
+tkg-prop:adaptationType a rdf:Property ;
+    rdfs:label "adaptation type"@en .
+
+tkg-prop:attendees a rdf:Property ;
+    rdfs:label "attendees"@en .
+
+tkg-prop:battleDate a rdf:Property ;
+    rdfs:label "battle date"@en .
+
+tkg-prop:boxOffice a rdf:Property ;
+    rdfs:label "box office"@en .
+
+tkg-prop:budget a rdf:Property ;
+    rdfs:label "budget"@en .
+
+tkg-prop:capital a rdf:Property ;
+    rdfs:label "capital"@en .
+
+tkg-prop:combatants a rdf:Property ;
+    rdfs:label "combatants"@en .
+
+tkg-prop:commanders a rdf:Property ;
+    rdfs:label "commanders"@en .
+
+tkg-prop:culture a rdf:Property ;
+    rdfs:label "culture"@en .
+
+tkg-prop:destroyed a rdf:Property ;
+    rdfs:label "destroyed"@en .
+
+tkg-prop:destruction a rdf:Property ;
+    rdfs:label "destruction"@en .
+
+tkg-prop:domain a rdf:Property ;
+    rdfs:label "domain"@en .
+
+tkg-prop:episodeNumber a rdf:Property ;
+    rdfs:label "episode number"@en .
+
+tkg-prop:events a rdf:Property ;
+    rdfs:label "events"@en .
+
+tkg-prop:founded a rdf:Property ;
+    rdfs:label "founded"@en .
+
+tkg-prop:height a rdf:Property ;
+    rdfs:label "height"@en .
+
+tkg-prop:homeland a rdf:Property ;
+    rdfs:label "homeland"@en .
+
+tkg-prop:house a rdf:Property ;
+    rdfs:label "house"@en .
+
+tkg-prop:inhabitants a rdf:Property ;
+    rdfs:label "inhabitants"@en .
+
+tkg-prop:itemType a rdf:Property ;
+    rdfs:label "item type"@en .
+
+tkg-prop:kindred a rdf:Property ;
+    rdfs:label "kindred"@en .
+
+tkg-prop:languageFamily a rdf:Property ;
+    rdfs:label "language family"@en .
+
+tkg-prop:languageType a rdf:Property ;
+    rdfs:label "language type"@en .
+
+tkg-prop:lifespan a rdf:Property ;
+    rdfs:label "lifespan"@en .
+
+tkg-prop:locationType a rdf:Property ;
+    rdfs:label "location type"@en .
+
+tkg-prop:material a rdf:Property ;
+    rdfs:label "material"@en .
+
+tkg-prop:narrator a rdf:Property ;
+    rdfs:label "narrator"@en .
+
+tkg-prop:origin a rdf:Property ;
+    rdfs:label "origin"@en .
+
+tkg-prop:outcome a rdf:Property ;
+    rdfs:label "outcome"@en .
+
+tkg-prop:owner a rdf:Property ;
+    rdfs:label "owner"@en .
+
+tkg-prop:participants a rdf:Property ;
+    rdfs:label "participants"@en .
+
+tkg-prop:purpose a rdf:Property ;
+    rdfs:label "purpose"@en .
+
+tkg-prop:race a rdf:Property ;
+    rdfs:label "race"@en ;
+    rdfs:domain tkg-onto:Character .
+
+tkg-prop:realm a rdf:Property ;
+    rdfs:label "realm"@en .
+
+tkg-prop:result a rdf:Property ;
+    rdfs:label "result"@en .
+
+tkg-prop:ruler a rdf:Property ;
+    rdfs:label "ruler"@en .
+
+tkg-prop:scale a rdf:Property ;
+    rdfs:label "scale"@en .
+
+tkg-prop:season a rdf:Property ;
+    rdfs:label "season"@en .
+
+tkg-prop:speakers a rdf:Property ;
+    rdfs:label "speakers"@en .
+
+tkg-prop:steed a rdf:Property ;
+    rdfs:label "steed"@en .
+
+tkg-prop:timePeriod a rdf:Property ;
+    rdfs:label "time period"@en .
+
+tkg-prop:titles a rdf:Property ;
+    rdfs:label "titles"@en .
+
+tkg-prop:type a rdf:Property ;
+    rdfs:label "type"@en .
+
+tkg-prop:weapon a rdf:Property ;
+    rdfs:label "weapon"@en .
+
+tkg-prop:writingSystem a rdf:Property ;
+    rdfs:label "writing system"@en .
+
+tkg:Elrond a tkg-onto:Character,
+        schema:Thing ;
+    tkg-prop:affiliation "White Council"@en ;
+    tkg-prop:age "6520"@en ;
+    tkg-prop:caption "\"Portrait of Elrond\" by :Category:Images by Tatyafinwe"@en ;
+    tkg-prop:clothing "Grey mantleSilver circlet"@en ;
+    tkg-prop:eyes "Grey"@en ;
+    tkg-prop:hair "Dark"@en ;
+    tkg-prop:heritage "Half-elven father and mother"@en ;
+    tkg-prop:house "House of Hador,Though Elrond and his brother Elros belonged to the House of Hador, they descended from House of Bëor House of Haleth House of Hador of the Edain as well as the Elves Houses of House of Fingolfin and Elwë (Thingol)., ''Author's notes'', Note 1, p. 323 but preferred the ElwëElrond chose the fate of the Eldar to carry on the lineages of Elwë and Turgon, but he preferred the lineage of Elwë because Elwë had not been subject to the Doom of Mandos., p. 371; and associated Note 19 on p. 376"@en ;
+    tkg-prop:image "Tatyafinwe - Portrait of Elrond.jpg"@en ;
+    tkg-prop:language "Sindarin, Quenya, Westron"@en ;
+    tkg-prop:location "Mouths of Sirion (before )LindonRivendellAman (after )"@en ;
+    tkg-prop:parentage "Eärendil (father)Elwing (mother)Maglor (foster father)"@en ;
+    tkg-prop:people "Half-elven"@en ;
+    tkg-prop:position "Ring-bearer of Vilya Vice-regent of EriadorHerald to Gil-galad"@en ;
+    tkg-prop:pronun "Sindarin,"@en ;
+    tkg-prop:rule "- (ruled 4765 years)"@en ;
+    tkg-prop:sailedfrom "Grey Havens"@en ;
+    tkg-prop:sailedwest "29 September,"@en ;
+    tkg-prop:siblings "Elros (twin brother)"@en ;
+    tkg-prop:titles "Lord of Rivendell"@en ;
+    schema:birthDate "Havens of Sirion"^^xsd:string ;
+    schema:children "Elladan & Elrohir (twins)ArwenAragorn (foster son)"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Elrond ;
+    schema:name "Elerondo (Quenya)Peredhel (Sindarin, \"Half-elven\")Master Elrond"@en ;
+    schema:spouse "Celebrían"@en .
+
+tkg:Gandalf a tkg-onto:Character,
+        schema:Thing ;
+    tkg-prop:affiliation "Five Guardians, Order of Wizards, White Council, Thorin and Company, Fellowship of the Ring"@en ;
+    tkg-prop:caption "\"A Light in the Dark\" by :Category:Images by Matt Stewart"@en ;
+    tkg-prop:clothing "Grey robes (later white), blue hat, grey scarf, black boots"@en ;
+    tkg-prop:eyes "Black that could become red"@en ;
+    tkg-prop:hair "Long white, silver beard"@en ;
+    tkg-prop:height "5'6\", p. 49"@en ;
+    tkg-prop:image "Matt Stewart - Gandalf - A Light in the Dark.jpg"@en ;
+    tkg-prop:language "Valarin, Elvish, Westron, Hobbitish"@en ;
+    tkg-prop:location "No fixed abode"@en ;
+    tkg-prop:people "Maiar (Wizards)"@en ;
+    tkg-prop:people-duplicated "Maiar"@en ;
+    tkg-prop:sailedfrom "Grey Havens"@en ;
+    tkg-prop:sailedwest "29 September,"@en ;
+    tkg-prop:steed "Shadowfax"@en ;
+    tkg-prop:titles "Guardian of the Third AgeThe GreyThe WhiteWhite RiderWhite Pilgrim"@en ;
+    tkg-prop:weapon "StaffGlamdringNarya"@en ;
+    schema:birthDate "Timeless Halls"^^xsd:string ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Gandalf ;
+    schema:name "Olórin (Quenya)Mithrandir (Sindarin)Incánus (Haradrim)Tharkûn (Khuzdul)(#Other names)"@en .
+
+tolkien-gateway:Elrond schema:about tkg:Elrond ;
+    schema:name "Elrond"@en .
+
+tolkien-gateway:Gandalf schema:about tkg:Gandalf ;
+    schema:name "Gandalf"@en .
+

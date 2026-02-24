@@ -1,0 +1,189 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix tkg-onto: <http://tolkien-kg.org/ontology/> .
+@prefix tkg-prop: <http://tolkien-kg.org/property/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Character Shape
+tkg-onto:CharacterShape
+    a sh:NodeShape ;
+    sh:targetClass tkg-onto:Character ;
+    sh:property [
+        sh:path schema:name ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Every character must have exactly one name" ;
+    ] ;
+    sh:property [
+        sh:path schema:gender ;
+        sh:datatype xsd:string ;
+        sh:in ("Male" "Female" "Unknown") ;
+        sh:maxCount 1 ;
+        sh:message "Gender must be Male, Female, or Unknown" ;
+    ] ;
+    sh:property [
+        sh:path tkg-prop:race ;
+        sh:datatype xsd:string ;
+        sh:in ("Elf" "Man" "Dwarf" "Hobbit" "Maiar" "Valar" "Orc" "Ent" "Eagle" "Dragon") ;
+        sh:maxCount 1 ;
+        sh:message "Race must be from the allowed list" ;
+    ] ;
+    sh:property [
+        sh:path schema:birthDate ;
+        sh:or (
+            [ sh:datatype xsd:string ]
+            [ sh:datatype xsd:gYear ]
+            [ sh:datatype xsd:date ]
+        ) ;
+        sh:maxCount 1 ;
+        sh:message "Birth date must be a string, year, or date" ;
+    ] ;
+    sh:property [
+        sh:path schema:deathDate ;
+        sh:or (
+            [ sh:datatype xsd:string ]
+            [ sh:datatype xsd:gYear ]
+            [ sh:datatype xsd:date ]
+        ) ;
+        sh:maxCount 1 ;
+        sh:message "Death date must be a string, year, or date" ;
+    ] ;
+    sh:property [
+        sh:path schema:spouse ;
+        sh:class tkg-onto:Character ;
+        sh:message "Spouse must be another Character" ;
+    ] ;
+    sh:property [
+        sh:path schema:parent ;
+        sh:class tkg-onto:Character ;
+        sh:message "Parent must be another Character" ;
+    ] ;
+    sh:property [
+        sh:path schema:children ;
+        sh:class tkg-onto:Character ;
+        sh:message "Children must be Characters" ;
+    ] .
+
+# Location Shape
+tkg-onto:LocationShape
+    a sh:NodeShape ;
+    sh:targetClass tkg-onto:Location ;
+    sh:property [
+        sh:path schema:name ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Every location must have exactly one name" ;
+    ] ;
+    sh:property [
+        sh:path schema:description ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+        sh:message "Description must be a string" ;
+    ] ;
+    sh:property [
+        sh:path schema:containedInPlace ;
+        sh:class tkg-onto:Location ;
+        sh:message "Contained location must be another Location" ;
+    ] .
+
+# Item Shape
+tkg-onto:ItemShape
+    a sh:NodeShape ;
+    sh:targetClass tkg-onto:Item ;
+    sh:property [
+        sh:path schema:name ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Every item must have exactly one name" ;
+    ] ;
+    sh:property [
+        sh:path schema:description ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+        sh:message "Description must be a string" ;
+    ] ;
+    sh:property [
+        sh:path schema:creator ;
+        sh:class tkg-onto:Character ;
+        sh:message "Creator must be a Character" ;
+    ] .
+
+# Organization Shape (for Fellowship, etc.)
+schema:OrganizationShape
+    a sh:NodeShape ;
+    sh:targetClass schema:Organization ;
+    sh:property [
+        sh:path schema:name ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Every organization must have exactly one name" ;
+    ] ;
+    sh:property [
+        sh:path schema:member ;
+        sh:class tkg-onto:Character ;
+        sh:message "Members must be Characters" ;
+    ] .
+
+# Property Shapes for Custom Properties
+tkg-prop:wieldsShape
+    a sh:PropertyShape ;
+    sh:path tkg-prop:wields ;
+    sh:class tkg-onto:Item ;
+    sh:message "Wields property must point to an Item" .
+
+tkg-prop:rulesShape
+    a sh:PropertyShape ;
+    sh:path tkg-prop:rules ;
+    sh:class tkg-onto:Location ;
+    sh:message "Rules property must point to a Location" .
+
+tkg-prop:memberOfShape
+    a sh:PropertyShape ;
+    sh:path tkg-prop:memberOf ;
+    sh:or (
+        [ sh:class schema:Organization ]
+        [ sh:class tkg-onto:Location ]
+    ) ;
+    sh:message "Member of must be an Organization or Location" .
+
+# Data Quality Constraints
+tkg-onto:DataQualityShape
+    a sh:NodeShape ;
+    sh:targetNode tkg-onto:Character, tkg-onto:Location, tkg-onto:Item ;
+    sh:property [
+        sh:path schema:mainEntityOfPage ;
+        sh:nodeKind sh:IRI ;
+        sh:pattern "^https://tolkiengateway\\.net/wiki/" ;
+        sh:message "Main entity page must be a Tolkien Gateway URL" ;
+    ] .
+
+# Consistency Constraints
+tkg-onto:ConsistencyShape
+    a sh:NodeShape ;
+    sh:targetClass tkg-onto:Character ;
+    # Spouse relationship should be symmetric
+    sh:sparql [
+        sh:message "Spouse relationship should be symmetric" ;
+        sh:select """
+            SELECT $this ?spouse WHERE {
+                $this schema:spouse ?spouse .
+                FILTER NOT EXISTS { ?spouse schema:spouse $this }
+            }
+        """ ;
+    ] ;
+    # Parent-child relationship consistency
+    sh:sparql [
+        sh:message "Parent-child relationship should be consistent" ;
+        sh:select """
+            SELECT $this ?parent WHERE {
+                $this schema:parent ?parent .
+                FILTER NOT EXISTS { ?parent schema:children $this }
+            }
+        """ ;
+    ] .

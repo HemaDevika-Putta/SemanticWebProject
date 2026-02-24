@@ -1,0 +1,142 @@
+# Sample SPARQL Queries for Tolkien Gateway Knowledge Graph
+
+# Query 1: List all characters with their names
+PREFIX tkg-onto: <http://tolkien-kg.org/ontology/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?character ?name WHERE {
+    ?character a tkg-onto:Character .
+    ?character schema:name ?name .
+}
+ORDER BY ?name
+
+---
+
+# Query 2: Find all Fellowship members
+PREFIX tkg: <http://tolkien-kg.org/resource/>
+PREFIX tkg-prop: <http://tolkien-kg.org/property/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?member ?name WHERE {
+    ?member tkg-prop:memberOf tkg:Fellowship_of_the_Ring .
+    ?member schema:name ?name .
+}
+
+---
+
+# Query 3: Character relationships (spouses, parents, children)
+PREFIX schema: <https://schema.org/>
+
+SELECT ?person1 ?name1 ?relationship ?person2 ?name2 WHERE {
+    {
+        ?person1 schema:spouse ?person2 .
+        ?person1 schema:name ?name1 .
+        ?person2 schema:name ?name2 .
+        BIND("spouse" AS ?relationship)
+    }
+    UNION
+    {
+        ?person1 schema:parent ?person2 .
+        ?person1 schema:name ?name1 .
+        ?person2 schema:name ?name2 .
+        BIND("parent" AS ?relationship)
+    }
+    UNION
+    {
+        ?person1 schema:children ?person2 .
+        ?person1 schema:name ?name1 .
+        ?person2 schema:name ?name2 .
+        BIND("child" AS ?relationship)
+    }
+}
+
+---
+
+# Query 4: Characters and their weapons
+PREFIX tkg-prop: <http://tolkien-kg.org/property/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?character ?charName ?weapon ?weaponName WHERE {
+    ?character tkg-prop:wields ?weapon .
+    ?character schema:name ?charName .
+    ?weapon schema:name ?weaponName .
+}
+
+---
+
+# Query 5: Rulers and their kingdoms
+PREFIX tkg-prop: <http://tolkien-kg.org/property/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?ruler ?rulerName ?kingdom ?kingdomName WHERE {
+    ?ruler tkg-prop:rules ?kingdom .
+    ?ruler schema:name ?rulerName .
+    ?kingdom schema:name ?kingdomName .
+}
+
+---
+
+# Query 6: Characters by race
+PREFIX tkg-prop: <http://tolkien-kg.org/property/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?race (COUNT(?character) AS ?count) WHERE {
+    ?character tkg-prop:race ?race .
+}
+GROUP BY ?race
+ORDER BY DESC(?count)
+
+---
+
+# Query 7: Locations and their descriptions
+PREFIX tkg-onto: <http://tolkien-kg.org/ontology/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?location ?name ?description WHERE {
+    ?location a tkg-onto:Location .
+    ?location schema:name ?name .
+    OPTIONAL { ?location schema:description ?description }
+}
+
+---
+
+# Query 8: Items and their creators
+PREFIX tkg-onto: <http://tolkien-kg.org/ontology/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?item ?itemName ?creator ?creatorName WHERE {
+    ?item a tkg-onto:Item .
+    ?item schema:name ?itemName .
+    ?item schema:creator ?creator .
+    ?creator schema:name ?creatorName .
+}
+
+---
+
+# Query 9: Characters with birth and death dates
+PREFIX schema: <https://schema.org/>
+
+SELECT ?character ?name ?birthDate ?deathDate WHERE {
+    ?character schema:name ?name .
+    OPTIONAL { ?character schema:birthDate ?birthDate }
+    OPTIONAL { ?character schema:deathDate ?deathDate }
+    FILTER(BOUND(?birthDate) || BOUND(?deathDate))
+}
+
+---
+
+# Query 10: Complex query - Fellowship members with their races and weapons
+PREFIX tkg: <http://tolkien-kg.org/resource/>
+PREFIX tkg-prop: <http://tolkien-kg.org/property/>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?member ?name ?race ?weapon ?weaponName WHERE {
+    ?member tkg-prop:memberOf tkg:Fellowship_of_the_Ring .
+    ?member schema:name ?name .
+    OPTIONAL { ?member tkg-prop:race ?race }
+    OPTIONAL { 
+        ?member tkg-prop:wields ?weapon .
+        ?weapon schema:name ?weaponName 
+    }
+}
+ORDER BY ?name

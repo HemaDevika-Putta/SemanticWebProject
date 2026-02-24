@@ -1,0 +1,2724 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tkg: <http://tolkien-kg.org/resource/> .
+@prefix tkg-onto: <http://tolkien-kg.org/ontology/> .
+@prefix tkg-prop: <http://tolkien-kg.org/property/> .
+@prefix tolkien-gateway: <https://tolkiengateway.net/wiki/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tkg-onto:Character a rdfs:Class ;
+    rdfs:label "Character"@en ;
+    rdfs:subClassOf schema:Person .
+
+tkg-onto:Item a rdfs:Class ;
+    rdfs:label "Item"@en ;
+    rdfs:subClassOf schema:Thing .
+
+tkg-onto:Location a rdfs:Class ;
+    rdfs:label "Location"@en ;
+    rdfs:subClassOf schema:Place .
+
+tkg-prop:culture a rdf:Property ;
+    rdfs:label "culture"@en .
+
+tkg-prop:house a rdf:Property ;
+    rdfs:label "house"@en .
+
+tkg-prop:memberOf a rdf:Property ;
+    rdfs:label "member of"@en ;
+    rdfs:domain tkg-onto:Character .
+
+tkg-prop:race a rdf:Property ;
+    rdfs:label "race"@en ;
+    rdfs:domain tkg-onto:Character .
+
+tkg-prop:rules a rdf:Property ;
+    rdfs:label "rules"@en ;
+    rdfs:domain tkg-onto:Character ;
+    rdfs:range tkg-onto:Location .
+
+tkg-prop:wields a rdf:Property ;
+    rdfs:label "wields"@en ;
+    rdfs:domain tkg-onto:Character ;
+    rdfs:range tkg-onto:Item .
+
+tkg:Card_A_Lie_in_Your_Eyes a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Playable on an untapped non-Ringwraith, non-Wizard character. Your opponent may either: tap the character, tap an ally the character controls, or choose for you to make a roll. If the result is greater than the character’s mind plus 6, the character is discarded (along with all non-follower cards he controls)."@en ;
+    schema:name "A Lie in Your Eyes"@en .
+
+tkg:Card_Alatar_the_Hunter a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "13"@en ;
+    tkg-prop:race "Maia"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Maia. Manifestation of Alatar. Two strikes. Attacker chooses defending characters. Detainment and -3 prowess against hero companies. Discard this card if Alatar comes into play. As a creature, may also be played keyed to Andrast, Old Pûkel Gap, Anfalas, Lamedon, Lebennin, Belfalas, or Anórien; or at sites in these regions. As a permanent-event, all Maia attacks: receive +1 prowess and +1 strike and attacker chooses defending characters. Discard when any play deck is exhausted."@en ;
+    schema:name "Alatar the Hunter"@en .
+
+tkg:Card_All_the_Bells_Ringing a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Resource"@en ;
+    tkg-prop:rarity "U3"@en ;
+    schema:description "Playable during opponent’s site phase before strikes are assigned on a hero company at a Free-hold [{F}] or Border-hold [{B}] if a minion company attacks. The attack is canceled and the minion company must face all automatic-attacks of the site—which attack normally, not as detainment. Afterwards, the minion company may attack the hero company again."@en ;
+    schema:name "All the Bells Ringing"@en .
+
+tkg:Card_Alliance_of_Free_Peoples a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Resource"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "If at least one hero Dwarf faction, one hero Elf faction, and one hero Man faction is in play, all hero Dwarf factions, hero Elf factions, and hero Man factions give an additional marshalling point. Discard when any hero Dwarf faction, hero Elf faction, or hero Man faction is discarded from play. Cannot be duplicated."@en ;
+    schema:name "Alliance of Free Peoples"@en .
+
+tkg:Card_Alone_and_Unadvised a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Corruption. Playable on a non-Wizard, non-Ringwraith character in a company with 3 or fewer characters. Target character makes a corruption check at the end of his movement/hazard phase for each region he moved through. All of his corruption checks are modified by adding the number of characters in his company. During his organization phase, the character may tap to attempt to remove this card. Make a roll—if the result is greater than 6, discard this card. Discard this card if his company has 4 or more characters. Cannot be duplicated on a given character."@en ;
+    schema:name "Alone and Unadvised"@en .
+
+tkg:Card_Biter_and_Beater a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Resource"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Playable on a company facing an Orc attack or in combat with an overt company. Also playable during opponent’s site phase. Every Sword of Gondolin, Orcrist, and Glamdring in target company give an additional +2 prowess bonus and lower the body of strikes their bearers face by 1."@en ;
+    schema:name "Biter and Beater!"@en .
+
+tkg:Card_Bûrat a tkg-onto:Collectible ;
+    tkg-prop:body "8"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Character"@en ;
+    tkg-prop:prowess "5"@en ;
+    tkg-prop:race "Troll"@en ;
+    tkg-prop:rarity "U2"@en ;
+    schema:description "Unique. Manifestation of “Bert”. May not be included with a starting company. May be played on the same turn Tûma and/or Wûluag is played, without counting against the one character per turn limit. Discard on a body check result of 8. +1 prowess against Dwarves. Tap Bûrat to untap Tûma or Wûluag if at the same site. If Tûma and/or Wûluag is in his company, Bûrat’s mind is reduced by one."@en ;
+    schema:name "Bûrat"@en .
+
+tkg:Card_Come_at_Need a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Playable if you have an ally able to be attacked in your hand. When this card is played, place one ally from your hand “off to the side” with it (the ally gives no marshalling points). The ally must be able to be attacked. If an opponent’s company moves to a site where the ally is playable, it faces a single-strike attack (with no type) with the attributes of the ally, except the prowess is increased by 7. The attack is detainment if the ally and the company are both minion or both hero; and this card is discarded afterwards. If defeated, discard this card and place the ally in your opponent’s marshalling point pile—he receives the ally’s marshalling points as kill points. You may return the ally to your hand and discard this card during your organization phase."@en ;
+    schema:name "Come at Need"@en .
+
+tkg:Card_Drughu a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Resource"@en ;
+    tkg-prop:rarity "U3"@en ;
+    schema:description "Playable on a hero company during your organization phase if you discard a ranger character from your hand. All characters in the company this turn receive +2 prowess against attacks keyed to Wilderness [{w}] and during combat at Ruins & Lairs [{R}]. Cannot be duplicated on a given company."@en ;
+    schema:name "Drughu"@en .
+
+tkg:Card_Durins_Folk a tkg-onto:Collectible ;
+    tkg-prop:body "-"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "8"@en ;
+    tkg-prop:race "Dwarves"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Dwarves. Five strikes. Detainment and -2 prowess against hero companies. May also be played keyed to The Shire."@en ;
+    schema:name "Durin’s Folk"@en .
+
+tkg:Card_Dwarven_Travelers a tkg-onto:Collectible ;
+    tkg-prop:body "-"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "8"@en ;
+    tkg-prop:race "Dwarves"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Dwarves. Three strikes. Detainment against hero and covert companies. Maia hazard creatures may be keyed to Border-holds [{B}] or Ruins & Lairs [{R}] against any company that has faced Dwarven Travelers this turn."@en ;
+    schema:name "Dwarven Travelers"@en .
+
+tkg:Card_Early_Harvest a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Playable on a faction that is normally playable at a Border-hold [{B}] (except Army of the Dead). Make a roll modified by -1 if the faction is a minion faction. Return the faction to opponent’s hand if the result plus the normal marshalling points the faction gives is greater than 12."@en ;
+    schema:name "Early Harvest"@en .
+
+tkg:Card_Enchanted_Stream a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Playable on a moving company with at least one Wilderness [{w}] in its site path. A ranger in the company can tap to cancel this card before it resolves. The company cannot voluntarily split or move to a new site unless it taps all of its untapped characters to a maximum of two during its organization phase. Discard during any organization phase if the  company is at a Haven/Darkhaven [{DH}]."@en ;
+    schema:name "Enchanted Stream"@en .
+
+tkg:Card_FEAR_FIRE_FOES a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Playable on a Free-hold [{F}] or Border-hold [{B}]. An additional automatic-attack is created at the site this turn: 5 strikes with 8 prowess (detainment, no attack type). Alternatively, playable on a detainment automatic-attack a minion company is facing. The attack becomes normal (not detainment) and has -1 prowess."@en ;
+    schema:name "FEAR! FIRE! FOES!"@en .
+
+tkg:Card_Farmer_Maggot a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Resource"@en ;
+    tkg-prop:rarity "R1"@en ;
+    schema:description "Unique. If one of your companies faces an attack while at a site in The Shire, Arthedain, or Cardolan, you may immediately replace its site card with another site card in The Shire, Arthedain, or Cardolan (from your location deck). If your company takes this option, the attack is canceled and this card is discarded."@en ;
+    schema:name "Farmer Maggot"@en .
+
+tkg:Card_Fealty_Under_Trial a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Playable on a minion in a Darkhaven [{DH}] or Barad-dûr. Make a roll adding the marshalling points (as though they were stored) and corruption points of all items and events played with target minion. All items and storable events played with target minion are then automatically stored (no corruption checks are made). Then, if the result was greater than 15, discard the minion (and all other cards played with him)."@en ;
+    schema:name "Fealty Under Trial"@en .
+
+tkg:Card_Full_of_Froth_and_Rage a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "All Spider and Animal attacks receive +2 prowess. Discard if a Spider or Animal attack is defeated. Cannot be duplicated."@en ;
+    schema:name "Full of Froth and Rage"@en .
+
+tkg:Card_Galadhrim a tkg-onto:Collectible ;
+    tkg-prop:body "7"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "11"@en ;
+    tkg-prop:race "Elves"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Elves. Three strikes. Detainment and -2 prowess against hero companies. Playable keyed to Lindon, Rhudaur, Wold & Foothills, or Anfalas; or at non-Haven sites in these regions. Each character wounded by Galadhrim must discard all items he bears."@en ;
+    schema:name "Galadhrim"@en .
+
+tkg:Card_Gandalf_the_White_Rider a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "13"@en ;
+    tkg-prop:race "Maia"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Maia. Manifestation of Gandalf. Two strikes. Detainment and -3 prowess against hero companies. Discard this card if Gandalf comes into play. As a creature, may also be played keyed to Arthedain, The Shire, Rhudaur, Lindon, Wold & Foothills, or Anfalas; or at sites in these regions. As a permanent-event, the hazard limit against all overt minion companies is increased by one. Discard when any play deck is exhausted."@en ;
+    schema:name "Gandalf the White Rider"@en .
+
+tkg:Card_Glamour_of_Surpassing_Excellance a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Resource"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Playable on a company at a Border-hold [{B}] or Free-hold [{F}]. Make a roll for each hazard permanent-event on characters in the company. Discard each hazard whose roll is greater than the number normally needed to remove it as printed on the card (ignoring all modifiers and conditions). If no number is given, the permanent-event is discarded if its result is greater than 8. Cannot be included in a Fallen-wizard's deck."@en ;
+    schema:name "Glamour of Surpassing Excellance"@en .
+
+tkg:Card_Knights_of_the_Prince a tkg-onto:Collectible ;
+    tkg-prop:body "8"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "10"@en ;
+    tkg-prop:race "Dúnedain"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Dúnedain. Four strikes. Detainment against hero companies. Playable at Anfalas, Belfalas, Lamedon, Lebennin, or Anórien; or at sites in these regions. Unless the attack is canceled, all untapped characters in defending company are tapped following this attack."@en ;
+    schema:name "Knights of the Prince"@en .
+
+tkg:Card_Lady_of_the_Golden_Wood a tkg-onto:Collectible ;
+    tkg-prop:body "10"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "12"@en ;
+    tkg-prop:race "Elves"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Elf. Manifestation of Galadriel. One strike. Detainment against hero companies. As a creature, may be played keyed to Wold & Foothills; or at sites in this region. As a permanent-event, all effects are automatically canceled which allow a minion player to search through or look at any portion of his play deck or discard pile outside of the normal sequence of play. Discard when any play deck is exhausted."@en ;
+    schema:name "Lady of the Golden Wood"@en .
+
+tkg:Card_Lord_of_the_Carrock a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "16"@en ;
+    tkg-prop:race "Men"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Man. Manifestation of Beorn. One strike. Detainment against hero companies. As a creature, may be played keyed to Anduin Vales, Woodland Realm, Western Mirkwood, Wold & Foothills, High Pass, or Redhorn Gate; or at sites in these regions. As a permanent-event, all influence attempts against Man factions are modified by -2. Discard when any play deck is exhausted."@en ;
+    schema:name "Lord of the Carrock"@en .
+
+tkg:Card_Lord_of_the_Haven a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "13"@en ;
+    tkg-prop:race "Elves"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Elf. Manifestation of Círdan. One strike. Detainment against hero companies. As a creature, may be played keyed to Lindon or any Coastal Sea [{c}] region; or at sites in these regions. As a short-event, tap up to two target characters in one company at a site in, or moving through, a Coastal Sea [{c}] region."@en ;
+    schema:name "Lord of the Haven"@en .
+
+tkg:Card_Master_of_the_House a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "14"@en ;
+    tkg-prop:race "Elves"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Elf. Manifestation of Elrond. One strike. Detainment against hero companies. As a creature, may be played keyed to Rhudaur, Arthedain, High Pass, The Shire, or Cardolan; or at sites in these regions. As a permanent-event, each player at the end of each turn may bring one Elf creature from his discard pile to his hand. Discard when any play deck is exhausted."@en ;
+    schema:name "Master of the House"@en .
+
+tkg:Card_Mauhúr a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Character"@en ;
+    tkg-prop:prowess "6"@en ;
+    tkg-prop:race "Orc"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Leader. Discard on a body check result of 9. +2 direct influence against Orcs and Orc factions."@en ;
+    schema:name "Mauhúr"@en .
+
+tkg:Card_Mount_Slain a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Resource"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Playable during any player’s turn if a strike against one of your companies from a Ringwraith attack or Nazgûl creature fails. If still in active play following its body check, discard the Ringwraith."@en ;
+    schema:name "Mount Slain"@en .
+
+tkg:Card_Mîonid a tkg-onto:Collectible ;
+    tkg-prop:body "8"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Character"@en ;
+    tkg-prop:prowess "5"@en ;
+    tkg-prop:race "Man"@en ;
+    tkg-prop:rarity "U2"@en ;
+    schema:description "Unique. +2 direct influence against any faction playable at Variag Camp."@en ;
+    schema:name "Mîonid"@en .
+
+tkg:Card_Near_to_Hear_a_Whisper a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Any agent may attack a company at his site at the start of the site phase if the company chooses not to enter the site. May be revealed on-guard if the company chooses not to enter the site. Discard when any play deck is exhausted. Cannot be duplicated."@en ;
+    schema:name "Near to Hear a Whisper"@en .
+
+tkg:Card_One_Foe_to_Breed_a_War a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Playable on a wounded non-Wizard, non-Ringwraith character. The next time target character would otherwise heal, discard this card instead. Attacking player may always assign the first strike of any attack to this character (unless Alatar moves into the company to face a strike). Cannot be duplicated on a given character."@en ;
+    schema:name "One Foe to Breed a War"@en .
+
+tkg:Card_Pallando_the_Soul-keeper a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "13"@en ;
+    tkg-prop:race "Maia"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Maia. Manifestation of Pallando. Two strikes. Detainment and -3 prowess against hero companies. Discard this card if Pallando comes into play. As a creature, may also be played keyed to Lindon, Númeriador, Arthedain, or Cardolan; or at sites in these regions. As a permanent-event, the next non-Ringwraith minion discarded from play is instead eliminated. Discard when a minion is so eliminated."@en ;
+    schema:name "Pallando the Soul-keeper"@en .
+
+tkg:Card_Perchen a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Character"@en ;
+    tkg-prop:prowess "3"@en ;
+    tkg-prop:race "Man"@en ;
+    tkg-prop:rarity "U2"@en ;
+    schema:description "Unique. +3 direct influence against any faction playable at Dunnish Clan-hold."@en ;
+    schema:name "Perchen"@en .
+
+tkg:Card_Pilfer_Anything_Unwatched a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "U1"@en ;
+    schema:description "Playable on an untapped agent. Tap the agent. Make a roll for a character in play of your choice with a home site the same as the agent’s current site. To the roll add 5 if the agent’s current site is also the agent’s home site. If the result is greater than the character’s mind plus 5, the character is returned to his player’s hand (one item may be transferred to another character in the same company). Cannot be played if your opponent is a minion player."@en ;
+    schema:name "Pilfer Anything Unwatched"@en .
+
+tkg:Card_Power_Built_by_Waiting a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Tap during a company’s movement/hazard phase to increase the hazard limit against that company by one. This card does not untap during your untap phase. You may use two against a company’s hazard limit to untap this card."@en ;
+    schema:name "Power Built by Waiting"@en .
+
+tkg:Card_Radagast_the_Tamer a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "13"@en ;
+    tkg-prop:race "Maia"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Maia. Manifestation of Radagast. Two strikes. Detainment and -3 prowess against hero companies. Discard this card if Radagast comes into play. As a creature, may also be played keyed to Southern Mirkwood, Western Mirkwood, Woodland Realm, Heart of Mirkwood, or Rhosgobel. As a permanent-event, all companies moving in Southern Mirkwood, Western Mirkwood, Woodland Realm, and/or Heart of Mirkwood have their hazard limit increased by one. Discard when any play deck is exhausted."@en ;
+    schema:name "Radagast the Tamer"@en .
+
+tkg:Card_Returned_Beyond_All_Hope a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "As a short-event, bring one hazard creature of the following type from your discard pile to your hand: Maia, Elf, Dwarf, or Dúnedain. Alternatively, as a short-event, bring a Maia permanent-event from active play to your hand. Alternatively, as a permanent-event, make a roll—if the result is greater than 8, bring an eliminated Elf or Maia hazard creature to its owner’s discard pile and place this card in your opponent’s marshalling point pile, otherwise, discard this card."@en ;
+    schema:name "Returned Beyond All Hope"@en .
+
+tkg:Card_Ride_Against_the_Enemy a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Playable on a company moving through a Wilderness [{w}] if you have a character in your hand. Reveal the character. A single-strike hazard creature attack is made on the company with the attributes of the revealed character, except the prowess is increased by 7. Other cards have no effect on this attack. The attack is detainment if the revealed character and the company are both minion or both hero. If defeated, place the character in your opponent’s marshalling point pile— he receives the character’s marshalling points as kill points. Otherwise, discard the character."@en ;
+    schema:name "Ride Against the Enemy"@en .
+
+tkg:Card_Saruman_the_Wise a tkg-onto:Collectible ;
+    tkg-prop:body "9"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "13"@en ;
+    tkg-prop:race "Maia"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Unique. Maia. Manifestation of Saruman. Three strikes. Detainment and -3 prowess against hero companies. Discard this card if Saruman comes into play. As a creature, may also be played keyed to Gap of Isen, Rohan, Enedhwaith, or Old Pûkel-land; or at sites in these regions. As a permanent-event, all ring items give one additional corruption point. Discard when any play deck is exhausted."@en ;
+    schema:name "Saruman the Wise"@en .
+
+tkg:Card_Short_Legs_Are_Slow a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "U3"@en ;
+    schema:description "This card affects companies with at least as many Hobbits as non-Hobbit characters. The number of region cards affected companies can play is reduced by one (normally from four to three). Affected companies cannot use starter movement if region movement is being used in the game. Cannot be duplicated. Discard when any play deck is exhausted."@en ;
+    schema:name "Short Legs Are Slow"@en .
+
+tkg:Card_Slip_Treacherously a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Tap all untapped items in play. Items effects not requiring tapping apply normally."@en ;
+    schema:name "Slip Treacherously"@en .
+
+tkg:Card_Stewards_Guard a tkg-onto:Collectible ;
+    tkg-prop:body "-"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "8"@en ;
+    tkg-prop:race "Dúnedain"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Dúnedain. Five strikes. Detainment against hero and covert companies. May be played keyed to Wold & Foothills, Rohan, Anórien, Lebennin, Brown Lands, Dagorlad, Ithilien, or Harondor."@en ;
+    schema:name "Steward’s Guard"@en .
+
+tkg:Card_Stout_Men_of_Gondor a tkg-onto:Collectible ;
+    tkg-prop:body "-"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "7"@en ;
+    tkg-prop:race "Men"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Men. Six strikes. Detainment against hero and covert companies. May be played keyed to Old Pûkel-land, Old Pûkel Gap, Andrast, Anfalas, Lamedon, Belfalas, Lebennin, Anórien, or Rohan; or at sites in these regions."@en ;
+    schema:name "Stout Men of Gondor"@en .
+
+tkg:Card_Summons_from_Long_Sleep a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "This card reserves up to one Dragon or Drake hazard creature at a time. To reserve a Dragon or Drake creature, place it face up “off to the side” with this card (not counting against the hazard limit). You may play a reserved creature as though it were in your hand. Discard this card after the reserved creature attacks. A reserved Dragon or Drake receives +2 prowess when attacking."@en ;
+    schema:name "Summons from Long Sleep"@en .
+
+tkg:Card_Trolls_from_the_Mountains a tkg-onto:Collectible ;
+    tkg-prop:body "5"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:prowess "12"@en ;
+    tkg-prop:race "Trolls"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Trolls. Three strikes."@en ;
+    schema:name "Trolls from the Mountains"@en .
+
+tkg:Card_Trouble_on_All_Borders a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C2"@en ;
+    schema:description "Playable on a unique faction in play. Any company moving through the region containing a site where the faction is playable, or through any region adjacent to this one, faces an attack. The attack is the same type as the faction and has 4 strikes with 8 prowess. The attack is detainment if the company and faction are both minion or both hero. Cannot be duplicated on a given  faction. Discard when any play deck is  exhausted."@en ;
+    schema:name "Trouble on All Borders"@en .
+
+tkg:Card_Turning_Hope_to_Despair a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "C3"@en ;
+    schema:description "Playable on a company facing a non-detainment attack from: Undead, Nazgûl, or Maia; does not count against the hazard limit. If the attack is not defeated, each character in the company makes a roll and adds his mind. If the result is less than 11, the character splits off from the company and forms his own company with the same site path as his original company. The character faces a separate movement/hazard phase this turn with a hazard limit of one."@en ;
+    schema:name "Turning Hope to Despair"@en .
+
+tkg:Card_Tûma a tkg-onto:Collectible ;
+    tkg-prop:body "8"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Character"@en ;
+    tkg-prop:prowess "6"@en ;
+    tkg-prop:race "Troll"@en ;
+    tkg-prop:rarity "U2"@en ;
+    schema:description "Unique. Manifestation of “Tom”. May not be included with a starting company. May be played on the same turn Bûrat and/or Wûluag is played, without counting against the one character per turn limit. Discard on a body check result of 8. +1 prowess against Dwarves. Tap Tûma to untap Bûrat or Wûluag if at the same site. If Bûrat and/or Wûluag is in his company, Tûma’s mind is reduced by one."@en ;
+    schema:name "Tûma"@en .
+
+tkg:Card_Unhappy_Blows a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "Playable on a company containing both Dwarves and Elves, or both Orcs and Trolls. Make a roll and subtract five (seven for Orcs and Trolls). If available, your opponent must choose and return to his hand any number of Elves and Dwarves (or Orcs and Trolls) in the company whose total mind equals or exceeds this result. Items played with these characters are also returned to opponent’s hand. Cannot be duplicated on a given turn."@en ;
+    schema:name "Unhappy Blows"@en .
+
+tkg:Card_Will_Shaken a tkg-onto:Collectible ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Hazard"@en ;
+    tkg-prop:rarity "R2"@en ;
+    schema:description "This card cannot be played. If your opponent looks at cards from your hand (due to the use of one of his cards or abilities) and sees Will Shaken, place this card in his marshalling point pile. He loses two miscellaneous marshalling points. Your opponent may skip his turn in order to place this card in your discard pile."@en ;
+    schema:name "Will Shaken"@en .
+
+tkg:Card_Wûluag a tkg-onto:Collectible ;
+    tkg-prop:body "8"@en ;
+    tkg-prop:cardSet "AS"@en ;
+    tkg-prop:cardType "Character"@en ;
+    tkg-prop:prowess "5"@en ;
+    tkg-prop:race "Troll"@en ;
+    tkg-prop:rarity "U2"@en ;
+    schema:description "Unique. Manifestation of “William”. May not be included with a starting company. May be played on the same turn Bûrat and/or Tûma is played, without counting against the one character per turn limit. Discard on a body check result of 8. +1 prowess against Dwarves. Tap Wûluag to untap Bûrat or Tûma if at the same site. If Bûrat and/or Tûma is in his company, Wûluag’s mind is reduced by one."@en ;
+    schema:name "Wûluag"@en .
+
+tkg:Frodo a tkg-onto:Character ;
+    rdfs:label "Frodo"@de,
+        "Frodo"@en,
+        "Frodo"@es,
+        "Frodon"@fr,
+        "Frodo"@it,
+        "Фродо"@ru ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:race "Hobbit"@en ;
+    tkg-prop:realm tkg:Shire ;
+    tkg-prop:wields tkg:Sting ;
+    owl:sameAs <http://dbpedia.org/resource/Frodo_Baggins> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Frodo_Baggins> ;
+    schema:description "Ring-bearer"@en ;
+    schema:gender "Male"@en ;
+    schema:name "Frodo"@en .
+
+tkg:Language_de a schema:Language ;
+    schema:alternateName "de"@en ;
+    schema:name "German"@en .
+
+tkg:Language_en a schema:Language ;
+    schema:alternateName "en"@en ;
+    schema:name "English"@en .
+
+tkg:Language_es a schema:Language ;
+    schema:alternateName "es"@en ;
+    schema:name "Spanish"@en .
+
+tkg:Language_fr a schema:Language ;
+    schema:alternateName "fr"@en ;
+    schema:name "French"@en .
+
+tkg:Language_it a schema:Language ;
+    schema:alternateName "it"@en ;
+    schema:name "Italian"@en .
+
+tkg:Sam a tkg-onto:Character ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:race "Hobbit"@en ;
+    tkg-prop:realm tkg:Shire ;
+    tkg-prop:wields tkg:Sting ;
+    schema:description "Gardener and loyal friend"@en ;
+    schema:gender "Male"@en ;
+    schema:name "Sam"@en .
+
+<http://dbpedia.org/resource/Aragorn> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Aragorn> .
+
+<http://dbpedia.org/resource/Boromir> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Boromir> .
+
+<http://dbpedia.org/resource/Elrond> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Elrond> .
+
+<http://dbpedia.org/resource/Frodo_Baggins> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Frodo_Baggins> .
+
+<http://dbpedia.org/resource/Galadriel> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Galadriel> .
+
+<http://dbpedia.org/resource/Gandalf> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gandalf> .
+
+<http://dbpedia.org/resource/Gimli_(Middle-earth)> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gimli_(Middle-earth)> .
+
+<http://dbpedia.org/resource/Gondor> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gondor> .
+
+<http://dbpedia.org/resource/Legolas> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Legolas> .
+
+<http://dbpedia.org/resource/Minas_Tirith> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Minas_Tirith> .
+
+<http://dbpedia.org/resource/Mordor> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Mordor> .
+
+<http://dbpedia.org/resource/Rivendell> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rivendell> .
+
+<http://dbpedia.org/resource/Rohan_(Middle-earth)> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rohan_(Middle-earth)> .
+
+<http://dbpedia.org/resource/Shire_(Middle-earth)> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Shire_(Middle-earth)> .
+
+<http://dbpedia.org/resource/The_Hobbit> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Hobbit> .
+
+<http://dbpedia.org/resource/The_Lord_of_the_Rings> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Lord_of_the_Rings> .
+
+<http://dbpedia.org/resource/The_Silmarillion> foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Silmarillion> .
+
+tkg:Anduril a tkg-onto:Item ;
+    schema:alternateName "Flame of the West"@en ;
+    schema:description "Sword of Aragorn, reforged from the shards of Narsil"@en ;
+    schema:mainEntityOfPage tolkien-gateway:And%C3%BAril ;
+    schema:name "Andúril"@en ;
+    schema:relatedLink tkg:Aragorn,
+        tkg:Elendil,
+        tkg:Narsil .
+
+tkg:Andúril a tkg-onto:Item ;
+    schema:name "Andúril"@en .
+
+tkg:Axe a tkg-onto:Item ;
+    schema:name "Axe"@en .
+
+tkg:Bow a tkg-onto:Item ;
+    schema:name "Bow"@en .
+
+tkg:Hadhafang a tkg-onto:Item ;
+    schema:name "Hadhafang"@en .
+
+tkg:Horn a tkg-onto:Item ;
+    schema:name "Horn"@en .
+
+tkg:Nenya a tkg-onto:Item ;
+    schema:name "Nenya"@en .
+
+tkg:One_Ring rdfs:label "Der Eine Ring"@de,
+        "One Ring"@en,
+        "Anillo Único"@es,
+        "Anneau unique"@fr,
+        "Anello del Potere"@it,
+        "Кольцо Всевластья"@ru .
+
+tolkien-gateway:Aragorn schema:about tkg:Aragorn ;
+    schema:name "Aragorn"@en .
+
+tolkien-gateway:Elrond schema:about tkg:Elrond ;
+    schema:name "Elrond"@en .
+
+tolkien-gateway:Gandalf schema:about tkg:Gandalf ;
+    schema:name "Gandalf"@en .
+
+tkg:Barad-d%C3%BBr a tkg-onto:Location ;
+    schema:alternateName "The Dark Tower"@en ;
+    schema:containedInPlace tkg:Mordor ;
+    schema:description "Fortress of Sauron in Mordor"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Barad-d%C3%BBr ;
+    schema:name "Barad-dûr"@en ;
+    schema:relatedLink tkg:Mordor,
+        tkg:Sauron,
+        tkg:The_One_Ring .
+
+tkg:Isengard a tkg-onto:Location ;
+    schema:containedInPlace tkg:Rohan ;
+    schema:description "Fortress of Saruman in the circle of Orthanc"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Isengard ;
+    schema:name "Isengard"@en ;
+    schema:relatedLink tkg:Orthanc,
+        tkg:Saruman,
+        tkg:Uruk-hai .
+
+tkg:Moria a tkg-onto:Location ;
+    schema:alternateName "Khazad-dûm"@en,
+        "The Mines of Moria"@en ;
+    schema:containedInPlace tkg:Misty_Mountains ;
+    schema:description "Ancient Dwarf city beneath the Misty Mountains"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Moria ;
+    schema:name "Moria"@en ;
+    schema:relatedLink tkg:Balin,
+        tkg:Durins_Bane,
+        tkg:Dwarves,
+        tkg:Fellowship_of_the_Ring .
+
+tkg:Shire rdfs:label "Das Auenland"@de,
+        "The Shire"@en,
+        "La Comarca"@es,
+        "La Comté"@fr,
+        "La Contea"@it,
+        "Шир"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/Shire_(Middle-earth)> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Shire_(Middle-earth)> .
+
+tkg:Galadriel a tkg-onto:Character ;
+    tkg-prop:culture "Noldor"@en ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:race "Elf"@en ;
+    tkg-prop:realm tkg:Lothlórien ;
+    tkg-prop:rules tkg:Lothl%C3%B3rien ;
+    tkg-prop:wields tkg:Nenya ;
+    owl:sameAs <http://dbpedia.org/resource/Galadriel> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Galadriel> ;
+    schema:alternateName "Lady of Light"@en,
+        "Lady of Lothlórien"@en ;
+    schema:children tkg:Celebr%C3%ADan ;
+    schema:description "Elven Lady of Lothlórien and keeper of Nenya"@en,
+        "Lady of Light"@en ;
+    schema:gender "Female"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Galadriel ;
+    schema:name "Galadriel"@en ;
+    schema:relatedLink tkg:Celeborn,
+        tkg:Elrond,
+        tkg:Fellowship_of_the_Ring,
+        tkg:Lothl%C3%B3rien,
+        tkg:White_Council ;
+    schema:spouse tkg:Celeborn .
+
+tkg:Glamdring a tkg-onto:Item ;
+    schema:name "Glamdring"@en .
+
+tkg:Minas_Tirith rdfs:label "Minas Tirith"@de,
+        "Minas Tirith"@en,
+        "Minas Tirith"@es,
+        "Minas Tirith"@fr,
+        "Minas Tirith"@it,
+        "Минас Тирит"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/Minas_Tirith> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Minas_Tirith> .
+
+tkg:Sting a tkg-onto:Item ;
+    schema:description "Elven short sword that glows blue when Orcs are near"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Sting ;
+    schema:name "Sting"@en ;
+    schema:relatedLink tkg:Bilbo_Baggins,
+        tkg:Frodo_Baggins,
+        tkg:Orcs .
+
+tkg:The_Hobbit rdfs:label "Der Hobbit"@de,
+        "The Hobbit"@en,
+        "El Hobbit"@es,
+        "Le Hobbit"@fr,
+        "Lo Hobbit"@it,
+        "Хоббит"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/The_Hobbit> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Hobbit> .
+
+tkg:The_Lord_of_the_Rings rdfs:label "Der Herr der Ringe"@de,
+        "The Lord of the Rings"@en,
+        "El Señor de los Anillos"@es,
+        "Le Seigneur des anneaux"@fr,
+        "Il Signore degli Anelli"@it,
+        "Властелин колец"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/The_Lord_of_the_Rings> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Lord_of_the_Rings> .
+
+tkg:The_Silmarillion owl:sameAs <http://dbpedia.org/resource/The_Silmarillion> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/The_Silmarillion> .
+
+tkg:Arwen a tkg-onto:Character ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:race "Elf"@en ;
+    tkg-prop:realm tkg:Rivendell ;
+    tkg-prop:wields tkg:Hadhafang ;
+    schema:description "Evenstar"@en ;
+    schema:gender "Female"@en ;
+    schema:name "Arwen"@en .
+
+tkg:Boromir a tkg-onto:Character ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:race "Man"@en ;
+    tkg-prop:realm tkg:Gondor ;
+    tkg-prop:wields tkg:Horn ;
+    owl:sameAs <http://dbpedia.org/resource/Boromir> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Boromir> ;
+    schema:description "Son of Denethor"@en ;
+    schema:gender "Male"@en ;
+    schema:name "Boromir"@en .
+
+tkg:Elrond a tkg-onto:Character ;
+    rdfs:label "Elrond"@de,
+        "Elrond"@en,
+        "Elrond"@es,
+        "Elrond"@fr,
+        "Elrond"@it,
+        "Элронд"@ru ;
+    tkg-prop:house "House of Hador,Though Elrond and his brother Elros belonged to the House of Hador, they descended from all three Houses of the Edain as well as the Elven Houses of Fingolfin and Elwë (Thingol).{{NM|P3xi}}, ''Author's notes'', Note 1, p. 323 but preferred the House of ElwëElrond chose the fate of the Eldar to carry on the lineages of Elwë and Turgon, but he preferred the lineage of Elwë because Elwë had not been subject to the Doom of Mandos.{{PM|Ros}}, p. 371; and associated Note 19 on p. 376"@en ;
+    owl:sameAs <http://dbpedia.org/resource/Elrond> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Elrond> ;
+    schema:about tkg:Category_Articles_needing_citation,
+        tkg:Category_Articles_with_IPA,
+        tkg:Category_Characters_in_The_Hobbit,
+        tkg:Category_Characters_in_The_Lord_of_the_Rings,
+        tkg:Category_Characters_in_The_Silmarillion,
+        tkg:Category_First_Age_characters,
+        tkg:Category_Half-elven,
+        tkg:Category_House_of_Hador,
+        tkg:Category_Ilkorin_names,
+        tkg:Category_Noldorin_names,
+        tkg:Category_Pages_with_short_description,
+        tkg:Category_Pronounced_articles,
+        tkg:Category_Rulers_in_Middle-earth,
+        tkg:Category_Second_Age_characters,
+        tkg:Category_Sindarin_names,
+        tkg:Category_Third_Age_characters ;
+    schema:birthDate "{{FA|532}}{{WJ|Years}}, version C of the manuscript, year changed to [>532], p. 348"^^xsd:string ;
+    schema:children tkg:Elladan,
+        tkg:Elrohir_twinsArwenAragorn_foster_son ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Elrond ;
+    schema:name "Elrond"@en ;
+    schema:parent tkg:E%C3%A4rendil_fatherElwing_motherMaglor_foster_father ;
+    schema:relatedLink <http://tolkien-kg.org/resource/%C3%89omer>,
+        <http://tolkien-kg.org/resource/%C3%89owyn>,
+        <http://tolkien-kg.org/resource/%C3%93in>,
+        <http://tolkien-kg.org/resource/%C3%93sanwe>,
+        tkg:14_October,
+        tkg:1937,
+        tkg:1955,
+        tkg:1958,
+        tkg:1972,
+        tkg:1_May,
+        tkg:20_May,
+        tkg:29_September,
+        tkg:30_November,
+        tkg:9_December,
+        tkg:A_Shadow_of_the_Past,
+        tkg:A_Short_Rest,
+        tkg:Ages,
+        tkg:Akallab%C3%AAth,
+        tkg:Alice_Jones,
+        tkg:Aman,
+        tkg:Amroth,
+        tkg:And%C3%BAril,
+        tkg:Andr%C3%A9_Morell,
+        tkg:Angmar,
+        tkg:Angus_McBride,
+        tkg:Anke_Ei%C3%9Fmann,
+        tkg:Annatar,
+        tkg:Appendix_A,
+        tkg:Appendix_B,
+        tkg:Aragorn,
+        tkg:Arnor,
+        tkg:Arveleg_I,
+        tkg:Arwen,
+        tkg:Attack_on_Dol_Guldur,
+        tkg:Azog,
+        tkg:Bain,
+        tkg:Balin,
+        tkg:Bard,
+        tkg:Battle_of_Dagorlad,
+        tkg:Beleriand,
+        tkg:Beorn,
+        tkg:Beren,
+        tkg:Bert,
+        tkg:Bifur,
+        tkg:Bilbo_Baggins,
+        tkg:Bofur,
+        tkg:Bolg,
+        tkg:Bombur,
+        tkg:Boromir,
+        tkg:C%C3%ADrdan,
+        tkg:Carl_F_Hostetter,
+        tkg:CategoryImages_by_Tatyafinwe,
+        tkg:CategoryImages_by_Tuuliky,
+        tkg:CategoryImages_of_Elrond,
+        tkg:Celeborn,
+        tkg:Celebr%C3%ADan,
+        tkg:Christopher_Gilson,
+        tkg:Christopher_Tolkien,
+        tkg:Council_of_Elrond,
+        tkg:Councillors,
+        tkg:Cyril_Ritchard,
+        tkg:D%C3%A1in_Ironfoot,
+        tkg:D%C3%BAnedain,
+        tkg:D%C3%BAnedain_of_Arnor,
+        tkg:Denethor,
+        tkg:Der_Hobbit_1980_German_radio_series,
+        tkg:Dior,
+        tkg:Dol_Guldur,
+        tkg:Doom_of_Mandos,
+        tkg:Dori,
+        tkg:Doriath,
+        tkg:Dunharrow,
+        tkg:Dwalin,
+        tkg:Dwarves,
+        tkg:E%C3%A4rendel,
+        tkg:E%C3%A4rendil,
+        tkg:E%C3%A4rwen,
+        tkg:EAs_The_Battle_for_Middle-earth_II,
+        tkg:Edain,
+        tkg:El,
+        tkg:Eldarion,
+        tkg:Elder_Days,
+        tkg:Elendil,
+        tkg:Elladan,
+        tkg:Elrohir,
+        tkg:Elros,
+        tkg:Elu_Thingol,
+        tkg:Elves,
+        tkg:Elw%C3%AB,
+        tkg:Elwing,
+        tkg:Ered_Luin,
+        tkg:Erestor,
+        tkg:Eriador,
+        tkg:Estel,
+        tkg:F%C3%ADli,
+        tkg:Fall_of_Gondolin,
+        tkg:Faramir,
+        tkg:Fellowship_of_the_Ring,
+        tkg:FileElrondmp3,
+        tkg:FileTatyafinwe_-_Portrait_of_Elrondjpg,
+        tkg:Finarfin,
+        tkg:First_Age,
+        tkg:First_Age_432,
+        tkg:First_Age_470,
+        tkg:First_Age_472,
+        tkg:First_Age_503,
+        tkg:First_Age_506,
+        tkg:First_Age_532,
+        tkg:First_Age_590,
+        tkg:First_Siege_of_Imladris,
+        tkg:Firstborn,
+        tkg:Fornost,
+        tkg:Fourth_Age,
+        tkg:Fourth_Age_1,
+        tkg:Fourth_Age_120,
+        tkg:Fourth_Age_121,
+        tkg:Fourth_Age_220,
+        tkg:Frodo_Baggins,
+        tkg:Galadhon,
+        tkg:Galadriel,
+        tkg:Galathil,
+        tkg:Galdor_of_the_Havens,
+        tkg:Gandalf,
+        tkg:Garard_Green,
+        tkg:Gil-galad,
+        tkg:Gimli,
+        tkg:Gl%C3%B3in,
+        tkg:Glamdring,
+        tkg:Glorfindel,
+        tkg:Goblin-town,
+        tkg:Gollum,
+        tkg:Gollum_How_We_Made_Movie_Magic,
+        tkg:Gollums_Song,
+        tkg:Gondolin,
+        tkg:Gondor,
+        tkg:Gr%C3%ADma,
+        tkg:Great_Goblin,
+        tkg:Great_Lands,
+        tkg:Grey_Havens,
+        tkg:Grishn%C3%A1kh,
+        tkg:Haldir,
+        tkg:Half-elven,
+        tkg:Havens_of_Sirion,
+        tkg:Heir_of_Isildur,
+        tkg:Helms_Deep,
+        tkg:HelpReferences,
+        tkg:Hobitit,
+        tkg:House_of_B%C3%ABor,
+        tkg:House_of_Fingolfin,
+        tkg:House_of_Hador,
+        tkg:House_of_Haleth,
+        tkg:Hugh_Dickson,
+        tkg:Hugo_Weaving,
+        tkg:Humphrey_Carpenter,
+        tkg:I_See_Fire,
+        tkg:Ian_McKellen,
+        tkg:Idril,
+        tkg:Into_the_West,
+        tkg:Isildur,
+        tkg:JRR_Tolkien,
+        tkg:Jenny_Dolfen,
+        tkg:Jim_Piddock,
+        tkg:John_Pullen,
+        tkg:K%C3%ADli,
+        tkg:Khazad-d%C3%BBm,
+        tkg:King_of_N%C3%BAmenor,
+        tkg:King_of_the_West,
+        tkg:Kings_of_Gondor,
+        tkg:L%C3%BAthien,
+        tkg:Last_Debate,
+        tkg:Lego_The_Hobbit_The_Video_Game,
+        tkg:Lego_The_Lord_of_the_Rings_The_Video_Game,
+        tkg:Legolas,
+        tkg:Leif_Wager,
+        tkg:Letter_211,
+        tkg:Letter_345,
+        tkg:Lindon,
+        tkg:Lonely_Mountain,
+        tkg:Lothl%C3%B3rien,
+        tkg:Lurtz,
+        tkg:Maedhros,
+        tkg:Maglor,
+        tkg:Man,
+        tkg:Many_Meetings,
+        tkg:Master_of_Lake-town,
+        tkg:May_It_Be,
+        tkg:Melian,
+        tkg:Men,
+        tkg:Menelrond,
+        tkg:Meriadoc_Brandybuck,
+        tkg:Middle-earth,
+        tkg:Minas_Tirith,
+        tkg:Minstrel_of_Gondor,
+        tkg:Mirkwood,
+        tkg:Moon-letters,
+        tkg:Mordor,
+        tkg:Morgoth,
+        tkg:Morgul-knife,
+        tkg:Morgul-wound,
+        tkg:Mount_Doom,
+        tkg:Mouths_of_Sirion,
+        tkg:N%C3%BAmenor,
+        tkg:Narsil,
+        tkg:Nauglam%C3%ADr,
+        tkg:Nazg%C3%BBl,
+        tkg:Necromancer,
+        tkg:Nimloth_of_Doriath,
+        tkg:Noldor,
+        tkg:Nori,
+        tkg:Oath_of_F%C3%ABanor,
+        tkg:Of_the_Voyage_of_E%C3%A4rendil_and_the_War_of_Wrath,
+        tkg:Orcrist,
+        tkg:Orcs,
+        tkg:Ori,
+        tkg:P%C3%A1n_prste%C5%88ov_2001-2003_Slovak_radio_series,
+        tkg:Parma_Eldalamberon_17,
+        tkg:Paths_of_the_Dead,
+        tkg:Paul_Frees,
+        tkg:Peregrin_Took,
+        tkg:Petri_Tikka,
+        tkg:Quendi_and_Eldar,
+        tkg:Quenta_Silmarillion,
+        tkg:Quenya,
+        tkg:Radagast,
+        tkg:RankinBass,
+        tkg:Reunited_Kingdom,
+        tkg:Ring-bearers,
+        tkg:Ring_of_Barahir,
+        tkg:Rivendell,
+        tkg:Robert_Aramayo,
+        tkg:Rohan,
+        tkg:Rohirrim,
+        tkg:Rond,
+        tkg:S%C3%BBr,
+        tkg:Sack_of_Eregion,
+        tkg:Sagan_om_Ringen_1971_film,
+        tkg:Samwise_Gamgee,
+        tkg:Saruman,
+        tkg:Sauron,
+        tkg:Sceptre_of_Ann%C3%BAminas,
+        tkg:Second_Age,
+        tkg:Second_Age_1695,
+        tkg:Second_Age_1697,
+        tkg:Second_Age_1700,
+        tkg:Second_Age_1701,
+        tkg:Second_Age_300,
+        tkg:Second_Age_3441,
+        tkg:Second_Age_442,
+        tkg:Second_Siege_of_Imladris,
+        tkg:Shards_of_Narsil,
+        tkg:Sharku,
+        tkg:Siege_of_Barad-d%C3%BBr,
+        tkg:Sigrid,
+        tkg:Silmaril,
+        tkg:Sindar,
+        tkg:Sindarin,
+        tkg:Smaug,
+        tkg:Smaug_Unleashing_the_Dragon,
+        tkg:Song_of_the_Lonely_Mountain,
+        tkg:Sons_of_F%C3%ABanor,
+        tkg:Tar-Minastir,
+        tkg:Tauriel,
+        tkg:Ted_Nasmith,
+        tkg:Th%C3%A9oden,
+        tkg:The_Art_of_The_Fellowship_of_the_Ring,
+        tkg:The_Art_of_The_Lord_of_the_Rings_film_book,
+        tkg:The_Art_of_The_Return_of_the_King,
+        tkg:The_Art_of_The_Two_Towers,
+        tkg:The_Council_of_Elrond,
+        tkg:The_Etymologies,
+        tkg:The_Fall_of_N%C3%BAmenor_chapter,
+        tkg:The_Fellowship_of_the_Ring,
+        tkg:The_Grey_Havens,
+        tkg:The_History_of_Galadriel_and_Celeborn,
+        tkg:The_Hobbit,
+        tkg:The_Hobbit_1968_radio_series,
+        tkg:The_Hobbit_1977_film,
+        tkg:The_Hobbit_1982_video_game,
+        tkg:The_Hobbit_2003_video_game,
+        tkg:The_Hobbit_An_Unexpected_Journey,
+        tkg:The_Hobbit_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Hobbit_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack_-_Special_Edition,
+        tkg:The_Hobbit_An_Unexpected_Journey_Annual_2013,
+        tkg:The_Hobbit_An_Unexpected_Journey_Chronicles_Art_Design,
+        tkg:The_Hobbit_An_Unexpected_Journey_Chronicles_Creatures_Characters,
+        tkg:The_Hobbit_An_Unexpected_Journey_Official_Movie_Guide,
+        tkg:The_Hobbit_An_Unexpected_Journey_The_Movie_Storybook,
+        tkg:The_Hobbit_An_Unexpected_Journey_The_World_of_Hobbits,
+        tkg:The_Hobbit_An_Unexpected_Journey_Visual_Companion,
+        tkg:The_Hobbit_An_Unexpected_Journey_extended_edition,
+        tkg:The_Hobbit_Armies_of_The_Third_Age,
+        tkg:The_Hobbit_Kingdoms_of_Middle-earth,
+        tkg:The_Hobbit_Motion_Picture_Trilogy_Location_Guide_Hobbiton_the_Lonely_Mountain_and_Beyond,
+        tkg:The_Hobbit_Sketchbook,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack_-_Special_Edition,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Activity_Book,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Annual_2015,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Chronicles_Art_Design,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Chronicles_The_Art_of_War,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Official_Movie_Guide,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_The_Movie_Storybook,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Visual_Companion,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_extended_edition,
+        tkg:The_Hobbit_The_Desolation_of_Smaug,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack_-_Special_Edition,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Activity_Book,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Annual_2014,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Chronicles_Art_Design,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Chronicles_Cloaks_Daggers,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Official_Movie_Guide,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Sticker_Book,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_The_Movie_Storybook,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Ultimate_Sticker_Collection,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Visual_Companion,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_extended_edition,
+        tkg:The_Hobbit_Trilogy_Location_Guidebook,
+        tkg:The_Hobbit_film_series,
+        tkg:The_Last_Goodbye,
+        tkg:The_Last_Stage,
+        tkg:The_Letters_of_JRR_Tolkien,
+        tkg:The_Lord_of_the_Rings,
+        tkg:The_Lord_of_the_Rings_1955_radio_series,
+        tkg:The_Lord_of_the_Rings_1978_film,
+        tkg:The_Lord_of_the_Rings_1981_radio_series,
+        tkg:The_Lord_of_the_Rings_Aragorns_Quest,
+        tkg:The_Lord_of_the_Rings_Complete_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_Conquest,
+        tkg:The_Lord_of_the_Rings_Location_Guidebook,
+        tkg:The_Lord_of_the_Rings_Location_Guidebook_Travel_Diary,
+        tkg:The_Lord_of_the_Rings_Official_Movie_Guide,
+        tkg:The_Lord_of_the_Rings_Online,
+        tkg:The_Lord_of_the_Rings_Sketchbook,
+        tkg:The_Lord_of_the_Rings_Tactics,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_video_game,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Rings_-_Insiders_Guide,
+        tkg:The_Lord_of_the_Rings_The_Making_of_the_Movie_Trilogy,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_video_game,
+        tkg:The_Lord_of_the_Rings_The_Rings_of_Power,
+        tkg:The_Lord_of_the_Rings_The_Third_Age,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Creatures,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_video_game,
+        tkg:The_Lord_of_the_Rings_Trilogy_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_War_in_the_North,
+        tkg:The_Lord_of_the_Rings_Weapons_and_Warfare,
+        tkg:The_Lord_of_the_Rings_film_series,
+        tkg:The_Lost_Road_and_Other_Writings,
+        tkg:The_Music_of_the_Lord_of_the_Rings_Films,
+        tkg:The_Nature_of_Middle-earth,
+        tkg:The_One_Ring,
+        tkg:The_Peoples_of_Middle-earth,
+        tkg:The_Problem_of_Ros,
+        tkg:The_Return_of_the_King,
+        tkg:The_Return_of_the_King_1980_film,
+        tkg:The_Silmarillion,
+        tkg:The_Tale_of_Years_The_War_of_the_Jewels,
+        tkg:The_War_of_the_Jewels,
+        tkg:There_and_Back_Again_An_Actors_Tale,
+        tkg:Thingol,
+        tkg:Third_Age,
+        tkg:Third_Age_109,
+        tkg:Third_Age_130,
+        tkg:Third_Age_1409,
+        tkg:Third_Age_241,
+        tkg:Third_Age_2463,
+        tkg:Third_Age_2510,
+        tkg:Third_Age_2851,
+        tkg:Third_Age_2931,
+        tkg:Third_Age_2933,
+        tkg:Third_Age_2941,
+        tkg:Third_Age_2953,
+        tkg:Third_Age_3021,
+        tkg:Third_Kinslaying,
+        tkg:Thorin,
+        tkg:Thorin_and_Company,
+        tkg:Thr%C3%A1in,
+        tkg:Thr%C3%B3r,
+        tkg:Thr%C3%B3rs_Map,
+        tkg:Thranduil,
+        tkg:Three_Keepers,
+        tkg:Tilda,
+        tkg:Tom,
+        tkg:Tom_Kane,
+        tkg:Treebeard,
+        tkg:Tuor,
+        tkg:Twins,
+        tkg:Unfinished_Tales,
+        tkg:UserArdamir,
+        tkg:Uttermost_West,
+        tkg:Valandil_King_of_Arnor,
+        tkg:Valar,
+        tkg:Valinor,
+        tkg:Vanyar,
+        tkg:Vilya,
+        tkg:War_of_Wrath,
+        tkg:War_of_the_Elves_and_Sauron,
+        tkg:War_of_the_Last_Alliance,
+        tkg:War_of_the_Ring,
+        tkg:Watchful_Peace,
+        tkg:Weathertop,
+        tkg:Westron,
+        tkg:White_Council,
+        tkg:White_Ship,
+        tkg:William,
+        tkg:Wise,
+        tkg:Witch-king,
+        tkg:Wizards,
+        tkg:Year_of_the_Trees_1200,
+        tkg:Year_of_the_Trees_1230,
+        tkg:Year_of_the_Trees_1362,
+        tkg:Years_of_the_Trees ;
+    schema:sibling tkg:Elros_twin_brother ;
+    schema:spouse tkg:Celebr%C3%ADan .
+
+tkg:Gandalf a tkg-onto:Character ;
+    rdfs:label "Gandalf"@de,
+        "Gandalf"@en,
+        "Gandalf"@es,
+        "Gandalf"@fr,
+        "Gandalf"@it,
+        "Гэндальф"@ru ;
+    tkg-prop:culture "Ainur"@en ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:memberOf tkg:Fellowship_of_the_Ring ;
+    tkg-prop:race "Maiar"@en ;
+    tkg-prop:realm tkg:Valinor ;
+    tkg-prop:wields tkg:Glamdring ;
+    owl:sameAs <http://dbpedia.org/resource/Gandalf> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gandalf> ;
+    schema:about tkg:Category_Articles_with_IPA,
+        tkg:Category_Characters_in_The_Hobbit,
+        tkg:Category_Characters_in_The_Lord_of_the_Rings,
+        tkg:Category_Characters_in_The_Silmarillion,
+        tkg:Category_First_Age_characters,
+        tkg:Category_Maiar,
+        tkg:Category_Norse_names,
+        tkg:Category_Pages_with_short_description,
+        tkg:Category_Pronounced_articles,
+        tkg:Category_Third_Age_characters,
+        tkg:Category_Wizards ;
+    schema:alternateName "Mithrandir"@en,
+        "Stormcrow"@en,
+        "The Grey Pilgrim"@en,
+        "The White Rider"@en ;
+    schema:birthDate "Creation of the Ainur"^^xsd:string ;
+    schema:description "One of the Istari (Wizards) sent to Middle-earth to oppose Sauron"@en,
+        "The Grey Wizard"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Gandalf ;
+    schema:name "Gandalf"@en ;
+    schema:relatedLink <http://tolkien-kg.org/resource/%C3%89omer>,
+        <http://tolkien-kg.org/resource/%C3%89owyn>,
+        <http://tolkien-kg.org/resource/%C3%93in>,
+        <http://tolkien-kg.org/resource/%C3%9Amaiar>,
+        tkg:11_October,
+        tkg:12_April,
+        tkg:13_April,
+        tkg:13_March,
+        tkg:14_March,
+        tkg:15_January,
+        tkg:1946,
+        tkg:1954,
+        tkg:1955,
+        tkg:1983,
+        tkg:1_May,
+        tkg:2010,
+        tkg:22_September,
+        tkg:25_December,
+        tkg:25_March,
+        tkg:25_September,
+        tkg:27_September,
+        tkg:29_September,
+        tkg:30_November,
+        tkg:4_November,
+        tkg:5_March,
+        tkg:7_December,
+        tkg:A_Journey_in_the_Dark,
+        tkg:A_Knife_in_the_Dark,
+        tkg:A_Long-expected_Party,
+        tkg:A_Warm_Welcome,
+        tkg:Ages,
+        tkg:Ainulindal%C3%AB,
+        tkg:Ainur,
+        tkg:Aiwendil,
+        tkg:Alan_Lee,
+        tkg:Almaren,
+        tkg:Aman,
+        tkg:Amon_Hen,
+        tkg:An%C3%B3rien,
+        tkg:An_Unexpected_Party,
+        tkg:Andriel,
+        tkg:Anduin,
+        tkg:Angmar,
+        tkg:Appendix_A,
+        tkg:Appendix_B,
+        tkg:Aragorn,
+        tkg:Aratar,
+        tkg:Arda,
+        tkg:Arien,
+        tkg:Arnor,
+        tkg:Arwen,
+        tkg:Aul%C3%AB,
+        tkg:Azog,
+        tkg:Back_Door,
+        tkg:Bag_End,
+        tkg:Baggins,
+        tkg:Bain,
+        tkg:Balin,
+        tkg:Balins_Tomb,
+        tkg:Balrog,
+        tkg:Balrogs,
+        tkg:Barad-d%C3%BBr,
+        tkg:Bard,
+        tkg:Barliman_Butterbur,
+        tkg:Barrow-blade,
+        tkg:Battle_of_Five_Armies,
+        tkg:Battle_of_the_Hornburg,
+        tkg:Battle_of_the_Morannon,
+        tkg:Battle_of_the_Peak,
+        tkg:Battle_of_the_Pelennor_Fields,
+        tkg:Beacons_of_Gondor,
+        tkg:Belegaer,
+        tkg:Beorn,
+        tkg:Beorns_Hall,
+        tkg:Bernard_Mayes,
+        tkg:Bert,
+        tkg:Bifur,
+        tkg:Bilbo_Baggins,
+        tkg:Bilbos_Farewell_Party,
+        tkg:Black_Gate,
+        tkg:Black_Shadow,
+        tkg:Bladorthin,
+        tkg:Blue_Mountains,
+        tkg:Blue_Wizards,
+        tkg:Bofur,
+        tkg:Boldog,
+        tkg:Bolg,
+        tkg:Bombur,
+        tkg:Book_of_Mazarbul,
+        tkg:Boromir,
+        tkg:Bree,
+        tkg:Brian_Sibley,
+        tkg:Bridge_of_Khazad-d%C3%BBm,
+        tkg:Bruinen,
+        tkg:Buckland,
+        tkg:Bywater,
+        tkg:C%C3%ADrdan,
+        tkg:Cair_Andros,
+        tkg:Caradhras,
+        tkg:Caras_Galadhon,
+        tkg:Carl_F_Hostetter,
+        tkg:Carrock,
+        tkg:CategoryImages_by_Kip_Rasmussen,
+        tkg:CategoryImages_by_Matt_Stewart,
+        tkg:CategoryImages_by_Michele_Mantoani,
+        tkg:CategoryImages_of_Gandalf,
+        tkg:Cave-trolls,
+        tkg:Celebdil,
+        tkg:Celeborn,
+        tkg:Chamber_of_Mazarbul,
+        tkg:Children_of_Il%C3%BAvatar,
+        tkg:Christina_Scull,
+        tkg:Christopher_Gilson,
+        tkg:Christopher_Tolkien,
+        tkg:Cirith_Ungol,
+        tkg:Cirth,
+        tkg:Council_of_Elrond,
+        tkg:Councillors,
+        tkg:Crack_of_Doom,
+        tkg:Creation_of_the_Ainur,
+        tkg:Crebain,
+        tkg:Cross-roads,
+        tkg:Cuivi%C3%A9nen,
+        tkg:Curumo,
+        tkg:D%C3%A1in_Ironfoot,
+        tkg:D%C3%A9agol,
+        tkg:D%C3%BAnedain,
+        tkg:Dagorlad,
+        tkg:Dale,
+        tkg:Daniel_Weyman,
+        tkg:Darrell_Sweet,
+        tkg:David_T_Wenzel,
+        tkg:Dead_Marshes,
+        tkg:Denethor,
+        tkg:Der_Berggeist,
+        tkg:Der_Herr_der_Ringe_1992_German_radio_series,
+        tkg:Der_Hobbit_1980_German_radio_series,
+        tkg:Derndingle,
+        tkg:Desolation_of_the_Dragon,
+        tkg:Dol_Guldur,
+        tkg:Donato_Giancola,
+        tkg:Doors_of_Durin,
+        tkg:Dori,
+        tkg:Dr%C3%BAadan_Forest,
+        tkg:Dragons,
+        tkg:Dunharrow,
+        tkg:Durins_Bane,
+        tkg:Durins_Tower,
+        tkg:Dwalin,
+        tkg:Dwarves,
+        tkg:Dwarves_of_Erebor,
+        tkg:Dwarves_of_the_Iron_Hills,
+        tkg:E%C3%A4,
+        tkg:E%C3%A4rendil,
+        tkg:E%C3%B6nw%C3%AB,
+        tkg:Eagles,
+        tkg:Eagles_Eyrie,
+        tkg:East,
+        tkg:Eastemnet,
+        tkg:Easterlings,
+        tkg:Edoras,
+        tkg:Eldar,
+        tkg:Elder_Days,
+        tkg:Electronic_Arts,
+        tkg:Elf-path,
+        tkg:Elfstone,
+        tkg:Elrond,
+        tkg:Elvenkings_Halls,
+        tkg:Elves,
+        tkg:Elves_of_Mirkwood,
+        tkg:Elvish,
+        tkg:Emyn_Muil,
+        tkg:Endless_Stair,
+        tkg:Ents,
+        tkg:Eradan_video_game_character,
+        tkg:Erebor,
+        tkg:Eregion,
+        tkg:Erestor,
+        tkg:Eriador,
+        tkg:Erkenbrand,
+        tkg:Est%C3%AB,
+        tkg:F%C3%ADli,
+        tkg:Fana,
+        tkg:Fangorn_Forest,
+        tkg:Faramir,
+        tkg:Faramir_The_War_of_the_Ring,
+        tkg:Farin_video_game_character,
+        tkg:Fellowship_of_the_Ring,
+        tkg:Field_of_Cormallen,
+        tkg:FileGandalfmp3,
+        tkg:FileMatt_Stewart_-_Gandalf_-_A_Light_in_the_Darkjpg,
+        tkg:FileQuenya_-_Ol%C3%B3rinmp3,
+        tkg:Fire_and_Water,
+        tkg:Five_Guardians,
+        tkg:Flame_of_Anor,
+        tkg:Forest_Gate,
+        tkg:Forest_River,
+        tkg:Free_peoples,
+        tkg:Frodo_Baggins,
+        tkg:Front_Porch,
+        tkg:Galadhrim,
+        tkg:Galadriel,
+        tkg:Galdor_of_the_Havens,
+        tkg:Gandalf_disambiguation,
+        tkg:Gandalfs_letter,
+        tkg:Gimli,
+        tkg:Gl%C3%B3in,
+        tkg:Glamdring,
+        tkg:Glittering_Caves,
+        tkg:Glorfindel,
+        tkg:Goblin-gate,
+        tkg:Goblin-town,
+        tkg:Gollum,
+        tkg:Gollum_How_We_Made_Movie_Magic,
+        tkg:Gollums_Song,
+        tkg:Gondor,
+        tkg:Gothmog_balrog,
+        tkg:Gr%C3%ADma,
+        tkg:Great_Eagle,
+        tkg:Great_Goblin,
+        tkg:Great_Hall_of_Thr%C3%A1in,
+        tkg:Great_Journey,
+        tkg:Green_Dragon,
+        tkg:Grey_Havens,
+        tkg:Grishn%C3%A1kh,
+        tkg:Grond_battering_ram,
+        tkg:Guardians_of_Middle-earth,
+        tkg:Guide_to_the_Names_in_The_Lord_of_the_Rings,
+        tkg:Gwahir,
+        tkg:Gwaihir,
+        tkg:Haldir,
+        tkg:Harad,
+        tkg:Haradrim,
+        tkg:Harry_Chase,
+        tkg:Heir_of_Isildur,
+        tkg:Helms_Deep,
+        tkg:Henneth_Ann%C3%BBn,
+        tkg:Heron_Carvic,
+        tkg:High_Pass,
+        tkg:Hill_of_Erech,
+        tkg:Hobbitish,
+        tkg:Hobbiton,
+        tkg:Hobbits,
+        tkg:Hobit_1989_Slovak_radio_series,
+        tkg:Hobitit,
+        tkg:Holman_Cotton,
+        tkg:Homeward_Bound,
+        tkg:Hornburg,
+        tkg:House_of_the_Stewards,
+        tkg:Humphrey_Carpenter,
+        tkg:Huorns,
+        tkg:I_See_Fire,
+        tkg:Ian_McKellen,
+        tkg:Il%C3%BAvatar,
+        tkg:Ilmar%C3%AB,
+        tkg:Imrahil,
+        tkg:Into_the_West,
+        tkg:Irmo,
+        tkg:Isengard,
+        tkg:Isildur,
+        tkg:Istari,
+        tkg:Ithilien,
+        tkg:JRR_Tolkien,
+        tkg:JRR_Tolkiens_Riders_of_Rohan,
+        tkg:JRR_Tolkiens_The_Lord_of_the_Rings_Vol_I_1990_video_game,
+        tkg:JRR_Tolkiens_The_Lord_of_the_Rings_Vol_I_SNES,
+        tkg:JRR_Tolkiens_War_in_Middle_Earth,
+        tkg:Jim_Ward,
+        tkg:John_A_Neris,
+        tkg:John_D_Rateliff,
+        tkg:John_Howe,
+        tkg:John_Huston,
+        tkg:Josef_Madlener,
+        tkg:K%C3%ADli,
+        tkg:Khand,
+        tkg:Khuzdul,
+        tkg:King_of_Durins_Folk,
+        tkg:Kingdom_under_the_Mountain,
+        tkg:L%C3%B3rien_Valinor,
+        tkg:Lake-men,
+        tkg:Lake-town,
+        tkg:Lamedon,
+        tkg:Language_of_Dale,
+        tkg:Last_Bridge,
+        tkg:Lebennin,
+        tkg:Lego,
+        tkg:Lego_The_Hobbit_The_Video_Game,
+        tkg:Lego_The_Lord_of_the_Rings_The_Video_Game,
+        tkg:Legolas,
+        tkg:Letter_107,
+        tkg:Letter_156,
+        tkg:Letter_175,
+        tkg:Linhir,
+        tkg:Lone-lands,
+        tkg:Lonely_Mountain,
+        tkg:Long_Lake,
+        tkg:Long_Winter,
+        tkg:Lords_of_the_Valar,
+        tkg:Lothl%C3%B3rien,
+        tkg:Lothl%C3%B3rien_chapter,
+        tkg:Lurtz,
+        tkg:M%C3%A1hanaxar,
+        tkg:Magic,
+        tkg:Maiar,
+        tkg:Mandos,
+        tkg:Manfred_Zimmermann,
+        tkg:Manw%C3%AB,
+        tkg:Many_Meetings,
+        tkg:Martin_Jarvis,
+        tkg:Master_of_Lake-town,
+        tkg:May_It_Be,
+        tkg:Meduseld,
+        tkg:Melian,
+        tkg:Melkor,
+        tkg:Men,
+        tkg:Meriadoc_Brandybuck,
+        tkg:Michael_Hordern,
+        tkg:Middle-earth,
+        tkg:Midsummer,
+        tkg:Mika_Milovana,
+        tkg:Minas_Ithil,
+        tkg:Minas_Tirith,
+        tkg:Minas_Tirith_chapter,
+        tkg:Miriam_Ellis,
+        tkg:Mirkwood,
+        tkg:Misty_Mountains,
+        tkg:Mith,
+        tkg:Mithlond,
+        tkg:Mithril-coat,
+        tkg:Morannon,
+        tkg:Mordor,
+        tkg:Morgai,
+        tkg:Morgoth,
+        tkg:Morgul-wound,
+        tkg:Morgul_Vale,
+        tkg:Moria,
+        tkg:Mount_Doom,
+        tkg:Mount_Doom_chapter,
+        tkg:Mouth_of_Sauron,
+        tkg:Mr_Baggins,
+        tkg:Mr_Underhill,
+        tkg:Music_of_the_Ainur,
+        tkg:Mythlore,
+        tkg:Mythlore_34,
+        tkg:Narya,
+        tkg:Nazg%C3%BBl,
+        tkg:Near_Harad,
+        tkg:Necromancer,
+        tkg:Nessa,
+        tkg:Nienna,
+        tkg:Nori,
+        tkg:Norman_Shelley,
+        tkg:North_Germanic_languages,
+        tkg:Of_the_Rings_of_Power_and_the_Third_Age,
+        tkg:Old_English,
+        tkg:Old_Forest,
+        tkg:Old_Norse,
+        tkg:Old_Toby,
+        tkg:Old_Took,
+        tkg:Olos,
+        tkg:One_Ring,
+        tkg:Orcs,
+        tkg:Orcs_of_the_Misty_Mountains,
+        tkg:Order_of_Wizards,
+        tkg:Ori,
+        tkg:Orodruin,
+        tkg:Orom%C3%AB,
+        tkg:Orthanc,
+        tkg:Osgiliath,
+        tkg:Oss%C3%AB,
+        tkg:Out_of_the_Frying-Pan_into_the_Fire,
+        tkg:Over_Hill_and_Under_Hill,
+        tkg:P%C3%A1n_prste%C5%88ov_2001-2003_Slovak_radio_series,
+        tkg:Palant%C3%ADri,
+        tkg:Parma_Eldalamberon_17,
+        tkg:Parth_Galen,
+        tkg:Paths_of_the_Dead,
+        tkg:Pelargir,
+        tkg:Pelennor_Fields,
+        tkg:Peregrin_Took,
+        tkg:Peter_Jackson,
+        tkg:Plateau_of_Gorgoroth,
+        tkg:Poetic_Edda,
+        tkg:PortalCharacters,
+        tkg:Prancing_Pony,
+        tkg:Queer_Lodgings,
+        tkg:Quenya,
+        tkg:Radagast,
+        tkg:Randir,
+        tkg:Rangers_of_the_North,
+        tkg:Ravenhill,
+        tkg:Redhorn_Pass,
+        tkg:Rhovanion,
+        tkg:Riddle_of_Strider,
+        tkg:Riddles_in_the_Dark,
+        tkg:Riders_of_Rohan,
+        tkg:Ring-bearer,
+        tkg:Ring-bearers,
+        tkg:Ring-inscription,
+        tkg:Ring_of_Power,
+        tkg:Ring_of_Thr%C3%B3r,
+        tkg:Rings_of_Power,
+        tkg:Ringwraiths,
+        tkg:Rivendell,
+        tkg:River_Running,
+        tkg:Roast_Mutton,
+        tkg:Roger_Garland,
+        tkg:Roger_Thomasson,
+        tkg:Rohan,
+        tkg:Rohanese,
+        tkg:Ruling_Steward,
+        tkg:Sagan_om_Ringen_1971_film,
+        tkg:Salmar,
+        tkg:Samwise_Gamgee,
+        tkg:Sarn_Ford,
+        tkg:Saruman,
+        tkg:Sauron,
+        tkg:Saurons_attack_on_Osgiliath,
+        tkg:Scroll_of_Isildur,
+        tkg:Sea_of_Rh%C3%BBn,
+        tkg:Second_Age,
+        tkg:Second_Age_1600,
+        tkg:Second_Age_3441,
+        tkg:Second_Music_of_the_Ainur,
+        tkg:Secret_Fire,
+        tkg:Seven_Rings,
+        tkg:Shadowfax,
+        tkg:Sharku,
+        tkg:Shelobs_Lair,
+        tkg:Sigrid,
+        tkg:Silvan_Elves,
+        tkg:Sindarin,
+        tkg:Smaug,
+        tkg:Smaug_Unleashing_the_Dragon,
+        tkg:Song_of_the_Lonely_Mountain,
+        tkg:Southfarthing,
+        tkg:Stairs_of_Cirith_Ungol,
+        tkg:Steven_M_Kramer,
+        tkg:Stone-trolls,
+        tkg:Stoors,
+        tkg:Strider_chapter,
+        tkg:Tales_of_the_Shire_A_The_Lord_of_the_Rings_Game,
+        tkg:Tauriel,
+        tkg:Ted_Nasmith,
+        tkg:Th%C3%A9oden,
+        tkg:Thains_Book,
+        tkg:The_Art_of_The_Fellowship_of_the_Ring,
+        tkg:The_Art_of_The_Lord_of_the_Rings_film_book,
+        tkg:The_Art_of_The_Return_of_the_King,
+        tkg:The_Art_of_The_Two_Towers,
+        tkg:The_Battle_of_the_Morannon,
+        tkg:The_Bridge_of_Khazad-d%C3%BBm,
+        tkg:The_Brothers_Hildebrandt,
+        tkg:The_Clouds_Burst,
+        tkg:The_Council_of_Elrond,
+        tkg:The_Fellowship_of_the_Ring,
+        tkg:The_Grey_Havens,
+        tkg:The_History_of_Galadriel_and_Celeborn,
+        tkg:The_History_of_The_Hobbit,
+        tkg:The_Hobbit,
+        tkg:The_Hobbit_1967_film,
+        tkg:The_Hobbit_1968_radio_series,
+        tkg:The_Hobbit_1977_film,
+        tkg:The_Hobbit_1979_radio_series,
+        tkg:The_Hobbit_1982_video_game,
+        tkg:The_Hobbit_1985_television_film,
+        tkg:The_Hobbit_2003_video_game,
+        tkg:The_Hobbit_An_Unexpected_Journey,
+        tkg:The_Hobbit_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Hobbit_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack_-_Special_Edition,
+        tkg:The_Hobbit_An_Unexpected_Journey_Annual_2013,
+        tkg:The_Hobbit_An_Unexpected_Journey_Chronicles_Art_Design,
+        tkg:The_Hobbit_An_Unexpected_Journey_Chronicles_Creatures_Characters,
+        tkg:The_Hobbit_An_Unexpected_Journey_Official_Movie_Guide,
+        tkg:The_Hobbit_An_Unexpected_Journey_The_Movie_Storybook,
+        tkg:The_Hobbit_An_Unexpected_Journey_The_World_of_Hobbits,
+        tkg:The_Hobbit_An_Unexpected_Journey_Visual_Companion,
+        tkg:The_Hobbit_An_Unexpected_Journey_extended_edition,
+        tkg:The_Hobbit_Armies_of_The_Third_Age,
+        tkg:The_Hobbit_Kingdoms_of_Middle-earth,
+        tkg:The_Hobbit_Motion_Picture_Trilogy_Location_Guide_Hobbiton_the_Lonely_Mountain_and_Beyond,
+        tkg:The_Hobbit_Sketchbook,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack_-_Special_Edition,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Activity_Book,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Annual_2015,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Chronicles_Art_Design,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Chronicles_The_Art_of_War,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Official_Movie_Guide,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_The_Movie_Storybook,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_Visual_Companion,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies_extended_edition,
+        tkg:The_Hobbit_The_Desolation_of_Smaug,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack_-_Special_Edition,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Activity_Book,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Annual_2014,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Chronicles_Art_Design,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Chronicles_Cloaks_Daggers,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Official_Movie_Guide,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Sticker_Book,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_The_Movie_Storybook,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Ultimate_Sticker_Collection,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_Visual_Companion,
+        tkg:The_Hobbit_The_Desolation_of_Smaug_extended_edition,
+        tkg:The_Hobbit_Trilogy_Location_Guidebook,
+        tkg:The_Hobbit_film_series,
+        tkg:The_Istari,
+        tkg:The_King_of_the_Golden_Hall,
+        tkg:The_Last_Goodbye,
+        tkg:The_Last_Stage,
+        tkg:The_Letters_of_JRR_Tolkien,
+        tkg:The_Lord_of_the_Rings,
+        tkg:The_Lord_of_the_Rings_1955_radio_series,
+        tkg:The_Lord_of_the_Rings_1978_film,
+        tkg:The_Lord_of_the_Rings_1979_radio_series,
+        tkg:The_Lord_of_the_Rings_1981_radio_series,
+        tkg:The_Lord_of_the_Rings_A_Readers_Companion,
+        tkg:The_Lord_of_the_Rings_Aragorns_Quest,
+        tkg:The_Lord_of_the_Rings_Complete_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_Conquest,
+        tkg:The_Lord_of_the_Rings_Gollum,
+        tkg:The_Lord_of_the_Rings_Location_Guidebook,
+        tkg:The_Lord_of_the_Rings_Location_Guidebook_Travel_Diary,
+        tkg:The_Lord_of_the_Rings_Official_Movie_Guide,
+        tkg:The_Lord_of_the_Rings_Online,
+        tkg:The_Lord_of_the_Rings_Online_Shadows_of_Angmar,
+        tkg:The_Lord_of_the_Rings_Sketchbook,
+        tkg:The_Lord_of_the_Rings_Tactics,
+        tkg:The_Lord_of_the_Rings_The_Battle_for_Middle-earth,
+        tkg:The_Lord_of_the_Rings_The_Battle_for_Middle-earth_II,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_video_game,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Rings_-_Insiders_Guide,
+        tkg:The_Lord_of_the_Rings_The_Making_of_the_Movie_Trilogy,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_video_game,
+        tkg:The_Lord_of_the_Rings_The_Rings_of_Power,
+        tkg:The_Lord_of_the_Rings_The_Third_Age,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Creatures,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_video_game,
+        tkg:The_Lord_of_the_Rings_Trilogy_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_War_in_the_North,
+        tkg:The_Lord_of_the_Rings_War_of_the_Ring,
+        tkg:The_Lord_of_the_Rings_Weapons_and_Warfare,
+        tkg:The_Lord_of_the_Rings_film_series,
+        tkg:The_Music_of_the_Lord_of_the_Rings_Films,
+        tkg:The_Nature_of_Middle-earth,
+        tkg:The_One_Ring,
+        tkg:The_Prancing_Pony,
+        tkg:The_Quest_of_Erebor,
+        tkg:The_Return_of_the_King,
+        tkg:The_Return_of_the_King_1980_film,
+        tkg:The_Riders_of_Rohan,
+        tkg:The_Ring_Goes_South,
+        tkg:The_Shadow_of_the_Past,
+        tkg:The_Shire,
+        tkg:The_Siege_of_Gondor,
+        tkg:The_Silmarillion,
+        tkg:The_Stranger,
+        tkg:The_Treason_of_Isengard,
+        tkg:The_Two_Towers,
+        tkg:The_Voice_of_Saruman,
+        tkg:The_War_of_the_Ring,
+        tkg:The_White,
+        tkg:The_White_Rider,
+        tkg:The_Window_on_the_West,
+        tkg:There_and_Back_Again_An_Actors_Tale,
+        tkg:Third_Age,
+        tkg:Third_Age_1000,
+        tkg:Third_Age_1100,
+        tkg:Third_Age_2,
+        tkg:Third_Age_2063,
+        tkg:Third_Age_2460,
+        tkg:Third_Age_2463,
+        tkg:Third_Age_2758,
+        tkg:Third_Age_2845,
+        tkg:Third_Age_2850,
+        tkg:Third_Age_2941,
+        tkg:Third_Age_2949,
+        tkg:Third_Age_2951,
+        tkg:Third_Age_2953,
+        tkg:Third_Age_2956,
+        tkg:Third_Age_3001,
+        tkg:Third_Age_3004,
+        tkg:Third_Age_3009,
+        tkg:Third_Age_3017,
+        tkg:Third_Age_3018,
+        tkg:Third_Age_3019,
+        tkg:Third_Age_3021,
+        tkg:Thorin,
+        tkg:Thorin_Oakenshield,
+        tkg:Thorin_and_Company,
+        tkg:Thr%C3%A1in,
+        tkg:Thr%C3%B3r,
+        tkg:Thr%C3%B3rs_Map,
+        tkg:Thranduil,
+        tkg:Three_Hunters,
+        tkg:Three_Keepers,
+        tkg:Three_Rings,
+        tkg:Three_is_Company,
+        tkg:Tilda,
+        tkg:Tilion,
+        tkg:Time,
+        tkg:Timeless_Halls,
+        tkg:Tom,
+        tkg:Tom_Bombadil,
+        tkg:Tom_Kane,
+        tkg:Tower_of_Cirith_Ungol,
+        tkg:Towers_of_the_Teeth,
+        tkg:Treebeard,
+        tkg:Trolls,
+        tkg:Trolls_lair,
+        tkg:Trollshaws,
+        tkg:Tulkas,
+        tkg:Uinen,
+        tkg:Ulmo,
+        tkg:Unfinished_Tales,
+        tkg:Unseen,
+        tkg:Uruk-Hai,
+        tkg:Uruk-hai,
+        tkg:UserArdamir,
+        tkg:UserGilgamesh,
+        tkg:V%C3%A1na,
+        tkg:V%C3%B6lusp%C3%A1,
+        tkg:Vair%C3%AB,
+        tkg:Valaquenta,
+        tkg:Valar,
+        tkg:Valarin,
+        tkg:Vales_of_Anduin,
+        tkg:Valier,
+        tkg:Valimar,
+        tkg:Valinor,
+        tkg:Varda,
+        tkg:Vesa_Vierikko,
+        tkg:War_of_the_Ring,
+        tkg:Wargs,
+        tkg:Warner_Bros,
+        tkg:Watchful_Peace,
+        tkg:Wayne_G_Hammond,
+        tkg:Weathertop,
+        tkg:Wellinghall,
+        tkg:Westfold,
+        tkg:Westlands,
+        tkg:Westron,
+        tkg:White_Council,
+        tkg:White_Ship,
+        tkg:William,
+        tkg:William_Squire,
+        tkg:Wise,
+        tkg:Witch-king,
+        tkg:Wizards,
+        tkg:Yavanna,
+        tkg:Yestare,
+        tkg:Yule .
+
+tkg:Rivendell rdfs:label "Bruchtal"@de,
+        "Rivendell"@en,
+        "Rivendel"@es,
+        "Fondcombe"@fr,
+        "Gran Burrone"@it,
+        "Ривенделл"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/Rivendell> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rivendell> .
+
+tkg:Rohan rdfs:label "Rohan"@de,
+        "Rohan"@en,
+        "Rohan"@es,
+        "Rohan"@fr,
+        "Rohan"@it,
+        "Рохан"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/Rohan_(Middle-earth)> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Rohan_(Middle-earth)> .
+
+tkg:The_Shire a tkg-onto:Location ;
+    schema:containedInPlace tkg:Eriador ;
+    schema:description "Homeland of the Hobbits in northwestern Middle-earth"@en ;
+    schema:mainEntityOfPage tolkien-gateway:The_Shire ;
+    schema:name "The Shire"@en ;
+    schema:relatedLink tkg:Bilbo_Baggins,
+        tkg:Frodo_Baggins,
+        tkg:Hobbits,
+        tkg:Samwise_Gamgee .
+
+tkg:Gimli a tkg-onto:Character ;
+    rdfs:label "Gimli"@de,
+        "Gimli"@en,
+        "Gimli"@es,
+        "Gimli"@fr,
+        "Gimli"@it,
+        "Гимли"@ru ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:memberOf tkg:Fellowship_of_the_Ring ;
+    tkg-prop:race "Dwarf"@en ;
+    tkg-prop:realm tkg:Erebor ;
+    tkg-prop:wields tkg:Axe ;
+    owl:sameAs <http://dbpedia.org/resource/Gimli_(Middle-earth)> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gimli_(Middle-earth)> ;
+    schema:description "Dwarf warrior and member of the Fellowship of the Ring"@en,
+        "Son of Glóin"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Gimli ;
+    schema:name "Gimli"@en ;
+    schema:parent tkg:Gl%C3%B3in ;
+    schema:relatedLink tkg:Erebor,
+        tkg:Fellowship_of_the_Ring,
+        tkg:Gl%C3%B3in,
+        tkg:Legolas,
+        tkg:Lothl%C3%B3rien .
+
+tkg:Legolas a tkg-onto:Character ;
+    rdfs:label "Legolas"@de,
+        "Legolas"@en,
+        "Legolas"@es,
+        "Legolas"@fr,
+        "Legolas"@it,
+        "Леголас"@ru ;
+    tkg-prop:culture "Sindar"@en ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:memberOf tkg:Fellowship_of_the_Ring ;
+    tkg-prop:race "Elf"@en ;
+    tkg-prop:realm tkg:Woodland_Realm ;
+    tkg-prop:wields tkg:Bow ;
+    owl:sameAs <http://dbpedia.org/resource/Legolas> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Legolas> ;
+    schema:description "Prince of the Woodland Realm"@en,
+        "Prince of the Woodland Realm and member of the Fellowship of the Ring"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Legolas ;
+    schema:name "Legolas"@en ;
+    schema:parent tkg:Thranduil ;
+    schema:relatedLink tkg:Aragorn,
+        tkg:Fellowship_of_the_Ring,
+        tkg:Gimli,
+        tkg:Mirkwood,
+        tkg:Thranduil .
+
+tkg:Aragorn a tkg-onto:Character ;
+    rdfs:label "Aragorn"@de,
+        "Aragorn"@en,
+        "Aragorn"@es,
+        "Aragorn"@fr,
+        "Aragorn"@it,
+        "Арагорн"@ru ;
+    tkg-prop:dataSource "LOTR Character Dataset"@en ;
+    tkg-prop:house "House of IsildurFounder of the House of Telcontar"@en ;
+    tkg-prop:memberOf tkg:Fellowship_of_the_Ring ;
+    tkg-prop:race "Man"@en ;
+    tkg-prop:realm tkg:Gondor ;
+    tkg-prop:rules tkg:Arnor,
+        tkg:Gondor ;
+    tkg-prop:wields tkg:Anduril,
+        tkg:Andúril ;
+    owl:sameAs <http://dbpedia.org/resource/Aragorn> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Aragorn> ;
+    schema:about tkg:Category_Articles_needing_citation,
+        tkg:Category_Articles_with_IPA,
+        tkg:Category_Characters_in_The_Lord_of_the_Rings,
+        tkg:Category_Characters_in_The_Silmarillion,
+        tkg:Category_Chieftains_of_the_D%C3%BAnedain,
+        tkg:Category_Fourth_Age_characters,
+        tkg:Category_House_of_Isildur,
+        tkg:Category_House_of_Telcontar,
+        tkg:Category_Mariners,
+        tkg:Category_Pages_with_short_description,
+        tkg:Category_Pronounced_articles,
+        tkg:Category_Rulers_of_Arnor,
+        tkg:Category_Rulers_of_Gondor,
+        tkg:Category_Sindarin_names,
+        tkg:Category_Third_Age_characters ;
+    schema:birthDate "TA 2931"^^xsd:string ;
+    schema:children tkg:EldarionAt_least_two_daughtersAppTale ;
+    schema:deathDate "1541"^^xsd:gYear ;
+    schema:description "King of Gondor and Arnor"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Aragorn ;
+    schema:name "Aragorn"@en ;
+    schema:parent tkg:Arathorn_II_fatherGilraen_motherElrond_foster_father ;
+    schema:relatedLink <http://tolkien-kg.org/resource/%C3%89omer>,
+        <http://tolkien-kg.org/resource/%C3%89owyn>,
+        tkg:15_January,
+        tkg:1963,
+        tkg:1_February,
+        tkg:1_March,
+        tkg:1_May,
+        tkg:2012,
+        tkg:22_August,
+        tkg:A_Knife_in_the_Dark,
+        tkg:Aganda%C3%BBr,
+        tkg:Aldamir,
+        tkg:Amlaith,
+        tkg:Amon_Hen,
+        tkg:An%C3%A1rion,
+        tkg:An%C3%B3rien,
+        tkg:Anardil_King_of_Gondor,
+        tkg:Ancestry_of_Aragorn_II,
+        tkg:And%C3%BAril,
+        tkg:Andriel,
+        tkg:Anduin,
+        tkg:Appendix_A,
+        tkg:Appendix_B,
+        tkg:Arador,
+        tkg:Araglas,
+        tkg:Aragorn_I,
+        tkg:Aragost,
+        tkg:Arahad_I,
+        tkg:Arahad_II,
+        tkg:Arahael,
+        tkg:Aran,
+        tkg:Aranarth,
+        tkg:Arantar,
+        tkg:Aranuir,
+        tkg:Araphant,
+        tkg:Araphor,
+        tkg:Arassuil,
+        tkg:Arathorn_I,
+        tkg:Arathorn_II,
+        tkg:Araval,
+        tkg:Aravir,
+        tkg:Aravorn,
+        tkg:Archet,
+        tkg:Argeleb_I,
+        tkg:Argeleb_II,
+        tkg:Argonui,
+        tkg:Arnor,
+        tkg:Arvedui,
+        tkg:Arvegil,
+        tkg:Arveleg_I,
+        tkg:Arveleg_II,
+        tkg:Arwen,
+        tkg:Asfaloth,
+        tkg:At_the_Sign_of_the_Prancing_Pony,
+        tkg:Atanatar_I,
+        tkg:Atanatar_II,
+        tkg:Athelas,
+        tkg:Barahir_Steward_of_Gondor,
+        tkg:Barliman_Butterbur,
+        tkg:Battle_of_the_Hornburg,
+        tkg:Battle_of_the_Morannon,
+        tkg:Battle_of_the_Pelennor_Fields,
+        tkg:Belecthor_I,
+        tkg:Belecthor_II,
+        tkg:Beleg_King_of_Arthedain,
+        tkg:Belegorn,
+        tkg:Beornings,
+        tkg:Beregond_Steward_of_Gondor,
+        tkg:Beren,
+        tkg:Beren_Steward_of_Gondor,
+        tkg:Bilbo_Baggins,
+        tkg:Bill_Ferny,
+        tkg:Black_Gate,
+        tkg:Boromir,
+        tkg:Boromir_Steward_of_Gondor,
+        tkg:Bree,
+        tkg:Bree-landers,
+        tkg:Buckland,
+        tkg:Cair_Andros,
+        tkg:Calimehtar_King_of_Gondor,
+        tkg:Calmacil_King_of_Gondor,
+        tkg:Captain_of_the_Haven,
+        tkg:Caradhras,
+        tkg:Caras_Galadhon,
+        tkg:Carl_F_Hostetter,
+        tkg:Carrock,
+        tkg:Castamir,
+        tkg:CategoryImages_by_Anna_Kulisz,
+        tkg:CategoryImages_by_Yulia_Alekseeva,
+        tkg:CategoryImages_of_Aragorn,
+        tkg:Catherine_Karina_Chmiel,
+        tkg:Celebdil,
+        tkg:Celeborn,
+        tkg:Celebrindor,
+        tkg:Celepharn,
+        tkg:Cemendur_King_of_Gondor,
+        tkg:Chieftain_of_the_D%C3%BAnedain,
+        tkg:Chieftains_of_the_D%C3%BAnedain,
+        tkg:Christina_Scull,
+        tkg:Christopher_Gilson,
+        tkg:Christopher_Tolkien,
+        tkg:Cirion,
+        tkg:Cirith_Ungol,
+        tkg:Ciryandil,
+        tkg:Connie_Veugen,
+        tkg:Corsairs_of_Umbar,
+        tkg:Council_of_Elrond,
+        tkg:Council_of_Gondor,
+        tkg:Cross-roads,
+        tkg:D%C3%BAnedain,
+        tkg:Dagorlad,
+        tkg:Daran_Norris,
+        tkg:Dark_Door,
+        tkg:Darrell_Sweet,
+        tkg:Dead_Marshes,
+        tkg:Denethor,
+        tkg:Denethor_I,
+        tkg:Derndingle,
+        tkg:Dior_Steward_of_Gondor,
+        tkg:Dol_Amroth,
+        tkg:Dr%C3%BAadan_Forest,
+        tkg:Dr%C3%BAedain,
+        tkg:Dunharrow,
+        tkg:Dunlendings,
+        tkg:Durins_Bane,
+        tkg:Dwimorberg,
+        tkg:E%C3%A4rendil_King_of_Gondor,
+        tkg:E%C3%A4rendur_King_of_Arnor,
+        tkg:E%C3%A4rnil_I,
+        tkg:E%C3%A4rnil_II,
+        tkg:E%C3%A4rnur,
+        tkg:East_Road,
+        tkg:Eastemnet,
+        tkg:Easterlings,
+        tkg:Ecthelion_I,
+        tkg:Ecthelion_II,
+        tkg:Edhel,
+        tkg:Edoras,
+        tkg:Egalmoth_Steward_of_Gondor,
+        tkg:Elboron,
+        tkg:Eldacar_King_of_Arnor,
+        tkg:Eldacar_King_of_Gondor,
+        tkg:Eldarion,
+        tkg:Elendil,
+        tkg:Elendur_King_of_Arnor,
+        tkg:Elessar,
+        tkg:Elessar_disambiguation,
+        tkg:Elfstone,
+        tkg:Elladan,
+        tkg:Elladan_and_Elrohir,
+        tkg:Elmo,
+        tkg:Elrohir,
+        tkg:Elrond,
+        tkg:Elves,
+        tkg:Emyn_Muil,
+        tkg:Ephel_D%C3%BAath,
+        tkg:Eradan,
+        tkg:Eradan_video_game_character,
+        tkg:Eregion,
+        tkg:Erestor,
+        tkg:Eriador,
+        tkg:Erkenbrand,
+        tkg:Estel,
+        tkg:Fangorn_Forest,
+        tkg:Faramir,
+        tkg:Farewell_to_L%C3%B3rien,
+        tkg:Farin_video_game_character,
+        tkg:Fellowship_of_the_Ring,
+        tkg:Field_of_Cormallen,
+        tkg:FileAragorn_Elessarmp3,
+        tkg:FileYulia_Alekseeva_-_Aragorn_in_Rivendelljpg,
+        tkg:Finw%C3%AB,
+        tkg:First_Age,
+        tkg:Flight_to_the_Ford,
+        tkg:Foresight,
+        tkg:Fornost,
+        tkg:Fourth_Age,
+        tkg:Fourth_Age_120,
+        tkg:Fourth_Age_82,
+        tkg:Frodo_Baggins,
+        tkg:Galadriel,
+        tkg:Galdor_of_the_Havens,
+        tkg:Gandalf,
+        tkg:Gildor,
+        tkg:Gilraen,
+        tkg:Gimli,
+        tkg:Gl%C3%B3in,
+        tkg:Glorfindel,
+        tkg:Godfrey_Kenton,
+        tkg:Gollum,
+        tkg:Gollum_How_We_Made_Movie_Magic,
+        tkg:Gollums_Song,
+        tkg:Gondor,
+        tkg:Gondorians,
+        tkg:Gorn,
+        tkg:Gothmog_Lieutenant_of_Morgul,
+        tkg:Gr%C3%ADma,
+        tkg:Grey_Company,
+        tkg:Grey_Havens,
+        tkg:Grishn%C3%A1kh,
+        tkg:H%C3%BArin_I,
+        tkg:H%C3%BArin_II,
+        tkg:H%C3%BArin_of_Emyn_Arnen,
+        tkg:Hador_Steward_of_Gondor,
+        tkg:Halbarad,
+        tkg:Haldir,
+        tkg:Half-elven,
+        tkg:Hallas,
+        tkg:Harad,
+        tkg:Haradrim,
+        tkg:Hasufel,
+        tkg:Heir_of_Isildur,
+        tkg:Helms_Deep,
+        tkg:Helms_Deep_chapter,
+        tkg:HelpReferences,
+        tkg:Henneth_Ann%C3%BBn,
+        tkg:Herion,
+        tkg:High_King_D%C3%BAnedain,
+        tkg:Hill_of_Erech,
+        tkg:Hobbits,
+        tkg:Hobitit,
+        tkg:Hornburg,
+        tkg:House_of_Isildur,
+        tkg:House_of_Telcontar,
+        tkg:Houses_of_Healing,
+        tkg:Humphrey_Carpenter,
+        tkg:Hyarmendacil_I,
+        tkg:Hyarmendacil_II,
+        tkg:Imrahil,
+        tkg:Inger_Edelfeldt,
+        tkg:Ingold,
+        tkg:Ingw%C3%AB,
+        tkg:Into_the_West,
+        tkg:Isengard,
+        tkg:Isildur,
+        tkg:Ithilien,
+        tkg:Ivorwen,
+        tkg:JRR_Tolkien,
+        tkg:JRR_Tolkiens_War_in_Middle_Earth,
+        tkg:Jef_Murray,
+        tkg:John_Hurt,
+        tkg:John_McAndrew,
+        tkg:Kari_V%C3%A4%C3%A4n%C3%A4nen,
+        tkg:King_of_Arnor,
+        tkg:King_of_Gondor,
+        tkg:Kings_of_Arnor,
+        tkg:Kings_of_Arthedain,
+        tkg:Kings_of_Gondor,
+        tkg:L%C3%BAthien,
+        tkg:Lamedon,
+        tkg:Last_Debate,
+        tkg:Laws_and_Customs_among_the_Eldar,
+        tkg:Lay_of_Leithian,
+        tkg:Lebennin,
+        tkg:Lego,
+        tkg:Lego_The_Lord_of_the_Rings_The_Video_Game,
+        tkg:Legolas,
+        tkg:Lenition,
+        tkg:Letter_244,
+        tkg:Linhir,
+        tkg:Livery_of_the_heirs_of_Elendil,
+        tkg:Lord_of_Emyn_Arnen,
+        tkg:Lothl%C3%B3rien,
+        tkg:Lothl%C3%B3rien_chapter,
+        tkg:Lurtz,
+        tkg:Maiar,
+        tkg:Mallor,
+        tkg:Malvegil,
+        tkg:Many_Meetings,
+        tkg:Many_Partings,
+        tkg:Mardil,
+        tkg:Master_of_Buckland,
+        tkg:May_It_Be,
+        tkg:Mayor_of_Michel_Delving,
+        tkg:Melian,
+        tkg:Men,
+        tkg:Meneldil,
+        tkg:Meriadoc_Brandybuck,
+        tkg:Minardil,
+        tkg:Minas_Tirith,
+        tkg:Mindolluin,
+        tkg:Mirkwood,
+        tkg:Mithril_Miniatures,
+        tkg:Mordor,
+        tkg:Morgai,
+        tkg:Morgoth,
+        tkg:Morgoths_Ring,
+        tkg:Morgul-knife,
+        tkg:Morgul_Vale,
+        tkg:Moria,
+        tkg:Mount_Doom,
+        tkg:Narmacil_I,
+        tkg:Narmacil_II,
+        tkg:Narsil,
+        tkg:Nazg%C3%BBl,
+        tkg:Nimloth_tree,
+        tkg:Oath_of_Eorl,
+        tkg:Oathbreakers,
+        tkg:Of_Beren_and_L%C3%BAthien,
+        tkg:Of_the_Rings_of_Power_and_the_Third_Age,
+        tkg:Olw%C3%AB,
+        tkg:Ondoher,
+        tkg:Orcs,
+        tkg:Orcs_of_the_Misty_Mountains,
+        tkg:Orodreth_Steward_of_Gondor,
+        tkg:Orthanc,
+        tkg:Orthanc-stone,
+        tkg:Osgiliath,
+        tkg:Ostoher,
+        tkg:P%C3%A1n_prste%C5%88ov,
+        tkg:Palant%C3%ADri,
+        tkg:Parma_Eldalamberon_17,
+        tkg:Parth_Galen,
+        tkg:Paths_of_the_Dead,
+        tkg:Pelargir,
+        tkg:Pelendur,
+        tkg:Peregrin_Took,
+        tkg:Plateau_of_Gorgoroth,
+        tkg:Prancing_Pony,
+        tkg:Prince_of_Ithilien,
+        tkg:Quenta_Silmarillion,
+        tkg:Quenya,
+        tkg:Quest_of_the_Ring,
+        tkg:R%C3%B3mendacil_I,
+        tkg:R%C3%B3mendacil_II,
+        tkg:Rangers_of_the_North,
+        tkg:RankinBass,
+        tkg:Rauros,
+        tkg:Reunited_Kingdom,
+        tkg:Rh%C3%BBn,
+        tkg:Rhovanion,
+        tkg:Ring-bearers,
+        tkg:Ring_of_Barahir,
+        tkg:Rivendell,
+        tkg:Robert_Stephens,
+        tkg:Rohan,
+        tkg:Roheryn,
+        tkg:Rohirrim,
+        tkg:Ruling_Steward,
+        tkg:Sagan_om_Ringen_1971_film,
+        tkg:Samwise_Gamgee,
+        tkg:Sarn,
+        tkg:Sarn_Ford,
+        tkg:Sarn_Gebir,
+        tkg:Saruman,
+        tkg:Sauron,
+        tkg:Sauron_Defeated,
+        tkg:Sceptre_of_Ann%C3%BAminas,
+        tkg:Sea_of_N%C3%BArnen,
+        tkg:Second_Age,
+        tkg:Second_Age_3320,
+        tkg:Second_Age_3440,
+        tkg:Second_Age_3441,
+        tkg:Sharku,
+        tkg:Shelobs_Lair,
+        tkg:Shire-hobbits,
+        tkg:Silmarils,
+        tkg:Sindarin,
+        tkg:Siriondil_King_of_Gondor,
+        tkg:Southern_Fiefs,
+        tkg:Stairs_of_Cirith_Ungol,
+        tkg:Star_of_Elendil,
+        tkg:Stephen_Hickman,
+        tkg:Steward_of_Gondor,
+        tkg:Stewards_of_Gondor,
+        tkg:Stone_of_Erech,
+        tkg:Strider_chapter,
+        tkg:Stuart_Townsend,
+        tkg:Surprise_attack_on_Umbar,
+        tkg:T%C3%BArin_I,
+        tkg:T%C3%BArin_II,
+        tkg:Tarannon_Falastur,
+        tkg:Tarcil,
+        tkg:Tarondor_King_of_Arnor,
+        tkg:Tarondor_King_of_Gondor,
+        tkg:Ted_Nasmith,
+        tkg:Telemnar,
+        tkg:Telumehtar_Umbardacil,
+        tkg:Th%C3%A9oden,
+        tkg:Thain,
+        tkg:The_Art_of_The_Fellowship_of_the_Ring,
+        tkg:The_Art_of_The_Lord_of_the_Rings_film_book,
+        tkg:The_Art_of_The_Return_of_the_King,
+        tkg:The_Art_of_The_Two_Towers,
+        tkg:The_Battle_of_the_Pelennor_Fields,
+        tkg:The_Battles_of_the_Fords_of_Isen,
+        tkg:The_Black_Gate_Opens,
+        tkg:The_Breaking_of_the_Fellowship,
+        tkg:The_Council_of_Elrond,
+        tkg:The_Departure_of_Boromir,
+        tkg:The_Fellowship_of_the_Ring,
+        tkg:The_History_of_Galadriel_and_Celeborn,
+        tkg:The_History_of_The_Lord_of_the_Rings,
+        tkg:The_Hobbit,
+        tkg:The_Hobbit_The_Battle_of_the_Five_Armies,
+        tkg:The_Houses_of_Healing,
+        tkg:The_Hunt_for_the_Ring,
+        tkg:The_King_of_the_Golden_Hall,
+        tkg:The_Last_Debate,
+        tkg:The_Later_Quenta_Silmarillion,
+        tkg:The_Letters_of_JRR_Tolkien,
+        tkg:The_Line_of_Elros_Kings_of_N%C3%BAmenor,
+        tkg:The_Lord_of_the_Rings,
+        tkg:The_Lord_of_the_Rings_1955_radio_series,
+        tkg:The_Lord_of_the_Rings_1978_film,
+        tkg:The_Lord_of_the_Rings_1979_radio_series,
+        tkg:The_Lord_of_the_Rings_1981_radio_series,
+        tkg:The_Lord_of_the_Rings_A_Readers_Companion,
+        tkg:The_Lord_of_the_Rings_Aragorns_Quest,
+        tkg:The_Lord_of_the_Rings_Complete_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_Conquest,
+        tkg:The_Lord_of_the_Rings_Heroes_of_Middle-earth,
+        tkg:The_Lord_of_the_Rings_Location_Guidebook,
+        tkg:The_Lord_of_the_Rings_Location_Guidebook_Travel_Diary,
+        tkg:The_Lord_of_the_Rings_Official_Movie_Guide,
+        tkg:The_Lord_of_the_Rings_Online,
+        tkg:The_Lord_of_the_Rings_Sketchbook,
+        tkg:The_Lord_of_the_Rings_Tactics,
+        tkg:The_Lord_of_the_Rings_The_Battle_for_Middle-earth,
+        tkg:The_Lord_of_the_Rings_The_Battle_for_Middle-earth_II,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Ring_video_game,
+        tkg:The_Lord_of_the_Rings_The_Fellowship_of_the_Rings_-_Insiders_Guide,
+        tkg:The_Lord_of_the_Rings_The_Making_of_the_Movie_Trilogy,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Return_of_the_King_video_game,
+        tkg:The_Lord_of_the_Rings_The_Third_Age,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_-_Original_Motion_Picture_Soundtrack,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_-_The_Complete_Recordings,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Creatures,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_Visual_Companion,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_extended_edition,
+        tkg:The_Lord_of_the_Rings_The_Two_Towers_video_game,
+        tkg:The_Lord_of_the_Rings_Trilogy_Photo_Guide,
+        tkg:The_Lord_of_the_Rings_War_in_the_North,
+        tkg:The_Lord_of_the_Rings_War_of_the_Ring,
+        tkg:The_Lord_of_the_Rings_Weapons_and_Warfare,
+        tkg:The_Lord_of_the_Rings_film_series,
+        tkg:The_Music_of_the_Lord_of_the_Rings_Films,
+        tkg:The_Muster_of_Rohan,
+        tkg:The_Nature_of_Middle-earth,
+        tkg:The_One_Ring,
+        tkg:The_Palant%C3%ADr,
+        tkg:The_Passing_of_the_Grey_Company,
+        tkg:The_Peoples_of_Middle-earth,
+        tkg:The_Prancing_Pony,
+        tkg:The_Return_of_the_King,
+        tkg:The_Return_of_the_King_1980_film,
+        tkg:The_Riders_of_Rohan,
+        tkg:The_Ring_Goes_South,
+        tkg:The_Shire,
+        tkg:The_Silmarillion,
+        tkg:The_Steward_and_the_King,
+        tkg:The_Tale_of_Aragorn_and_Arwen,
+        tkg:The_Two_Towers,
+        tkg:The_White_Rider,
+        tkg:The_Wild,
+        tkg:Thengel,
+        tkg:Theodore_Bikel,
+        tkg:There_and_Back_Again_An_Actors_Tale,
+        tkg:Thingol,
+        tkg:Third_Age,
+        tkg:Third_Age_1015,
+        tkg:Third_Age_1029,
+        tkg:Third_Age_1110,
+        tkg:Third_Age_1149,
+        tkg:Third_Age_1191,
+        tkg:Third_Age_1226,
+        tkg:Third_Age_1272,
+        tkg:Third_Age_1294,
+        tkg:Third_Age_1304,
+        tkg:Third_Age_1349,
+        tkg:Third_Age_1356,
+        tkg:Third_Age_1366,
+        tkg:Third_Age_1409,
+        tkg:Third_Age_1432,
+        tkg:Third_Age_1437,
+        tkg:Third_Age_1447,
+        tkg:Third_Age_1490,
+        tkg:Third_Age_1540,
+        tkg:Third_Age_158,
+        tkg:Third_Age_1589,
+        tkg:Third_Age_1621,
+        tkg:Third_Age_1634,
+        tkg:Third_Age_1636,
+        tkg:Third_Age_1670,
+        tkg:Third_Age_1743,
+        tkg:Third_Age_1798,
+        tkg:Third_Age_1813,
+        tkg:Third_Age_1850,
+        tkg:Third_Age_1856,
+        tkg:Third_Age_1891,
+        tkg:Third_Age_1936,
+        tkg:Third_Age_1944,
+        tkg:Third_Age_1945,
+        tkg:Third_Age_1964,
+        tkg:Third_Age_1975,
+        tkg:Third_Age_1998,
+        tkg:Third_Age_2,
+        tkg:Third_Age_2029,
+        tkg:Third_Age_2043,
+        tkg:Third_Age_2050,
+        tkg:Third_Age_2080,
+        tkg:Third_Age_2106,
+        tkg:Third_Age_2116,
+        tkg:Third_Age_2148,
+        tkg:Third_Age_2177,
+        tkg:Third_Age_2204,
+        tkg:Third_Age_2244,
+        tkg:Third_Age_2247,
+        tkg:Third_Age_2278,
+        tkg:Third_Age_2319,
+        tkg:Third_Age_2327,
+        tkg:Third_Age_238,
+        tkg:Third_Age_2395,
+        tkg:Third_Age_2412,
+        tkg:Third_Age_2435,
+        tkg:Third_Age_2455,
+        tkg:Third_Age_2477,
+        tkg:Third_Age_2489,
+        tkg:Third_Age_249,
+        tkg:Third_Age_2523,
+        tkg:Third_Age_2567,
+        tkg:Third_Age_2588,
+        tkg:Third_Age_2605,
+        tkg:Third_Age_2628,
+        tkg:Third_Age_2654,
+        tkg:Third_Age_2655,
+        tkg:Third_Age_2685,
+        tkg:Third_Age_2698,
+        tkg:Third_Age_2719,
+        tkg:Third_Age_2743,
+        tkg:Third_Age_2763,
+        tkg:Third_Age_2784,
+        tkg:Third_Age_2811,
+        tkg:Third_Age_2848,
+        tkg:Third_Age_2872,
+        tkg:Third_Age_2882,
+        tkg:Third_Age_2912,
+        tkg:Third_Age_2914,
+        tkg:Third_Age_2930,
+        tkg:Third_Age_2931,
+        tkg:Third_Age_2933,
+        tkg:Third_Age_2952,
+        tkg:Third_Age_2953,
+        tkg:Third_Age_2956,
+        tkg:Third_Age_2957,
+        tkg:Third_Age_2980,
+        tkg:Third_Age_2984,
+        tkg:Third_Age_3001,
+        tkg:Third_Age_3007,
+        tkg:Third_Age_3009,
+        tkg:Third_Age_3017,
+        tkg:Third_Age_3019,
+        tkg:Third_Age_324,
+        tkg:Third_Age_339,
+        tkg:Third_Age_411,
+        tkg:Third_Age_435,
+        tkg:Third_Age_492,
+        tkg:Third_Age_515,
+        tkg:Third_Age_541,
+        tkg:Third_Age_602,
+        tkg:Third_Age_652,
+        tkg:Third_Age_667,
+        tkg:Third_Age_748,
+        tkg:Third_Age_777,
+        tkg:Third_Age_830,
+        tkg:Third_Age_861,
+        tkg:Third_Age_913,
+        tkg:Third_Age_936,
+        tkg:Third_Age_946,
+        tkg:Thorondir,
+        tkg:Thorongil,
+        tkg:Thranduil,
+        tkg:Three_Hunters,
+        tkg:Timeline_of_Aragorn,
+        tkg:Tom_Luce,
+        tkg:Tower_Hills,
+        tkg:Tower_of_Cirith_Ungol,
+        tkg:Treebeard,
+        tkg:Trotter,
+        tkg:Turambar_King_of_Gondor,
+        tkg:Turgon_Steward_of_Gondor,
+        tkg:Unfinished_Tales,
+        tkg:Uruk-hai,
+        tkg:UserArdamir,
+        tkg:Valacar,
+        tkg:Valandil_King_of_Arnor,
+        tkg:Valandur,
+        tkg:Vales_of_Anduin,
+        tkg:Valinor,
+        tkg:Viggo_Mortensen,
+        tkg:Vivendi,
+        tkg:Vorondil,
+        tkg:Wandering_Companies,
+        tkg:War_of_the_Ring,
+        tkg:Wargs,
+        tkg:Wayne_G_Hammond,
+        tkg:Weathertop,
+        tkg:Wellinghall,
+        tkg:West,
+        tkg:Westlands,
+        tkg:Westmarch,
+        tkg:Westron,
+        tkg:White_Council,
+        tkg:White_Tree_of_Gondor,
+        tkg:Wise,
+        tkg:Witch-king,
+        tkg:Wizards,
+        tkg:Years_of_the_Trees ;
+    schema:spouse tkg:Arwen .
+
+tkg:Gondor rdfs:label "Gondor"@de,
+        "Gondor"@en,
+        "Gondor"@es,
+        "Gondor"@fr,
+        "Gondor"@it,
+        "Гондор"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/Gondor> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Gondor> .
+
+tkg:Samwise_Gamgee a tkg-onto:Character ;
+    tkg-prop:memberOf tkg:Fellowship_of_the_Ring ;
+    tkg-prop:race "Hobbit"@en ;
+    schema:alternateName "Sam"@en ;
+    schema:birthDate "TA 2980"^^xsd:string ;
+    schema:description "Hobbit gardener and loyal companion to Frodo"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Samwise_Gamgee ;
+    schema:name "Samwise Gamgee"@en ;
+    schema:relatedLink tkg:Fellowship_of_the_Ring,
+        tkg:Frodo_Baggins,
+        tkg:Mount_Doom,
+        tkg:The_Shire ;
+    schema:spouse tkg:Rosie_Cotton .
+
+tkg:Sauron a tkg-onto:Character ;
+    tkg-prop:race "Maiar"@en ;
+    tkg-prop:rules tkg:Mordor ;
+    schema:alternateName "Lord of Mordor"@en,
+        "The Dark Lord"@en,
+        "The Necromancer"@en ;
+    schema:description "Dark Lord and creator of the One Ring"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Sauron ;
+    schema:name "Sauron"@en ;
+    schema:relatedLink tkg:Barad-d%C3%BBr,
+        tkg:Mordor,
+        tkg:Mount_Doom,
+        tkg:Nazg%C3%BBl,
+        tkg:The_One_Ring .
+
+tkg:The_One_Ring a tkg-onto:Item ;
+    schema:alternateName "The Ring of Power"@en,
+        "The Ruling Ring"@en ;
+    schema:creator tkg:Sauron ;
+    schema:description "Master Ring created by Sauron to control all other Rings of Power"@en ;
+    schema:mainEntityOfPage tolkien-gateway:The_One_Ring ;
+    schema:name "The One Ring"@en ;
+    schema:relatedLink tkg:Bilbo_Baggins,
+        tkg:Frodo_Baggins,
+        tkg:Mount_Doom,
+        tkg:Sauron .
+
+tkg:Mordor rdfs:label "Mordor"@de,
+        "Mordor"@en,
+        "Mordor"@es,
+        "Mordor"@fr,
+        "Mordor"@it,
+        "Мордор"@ru ;
+    owl:sameAs <http://dbpedia.org/resource/Mordor> ;
+    foaf:isPrimaryTopicOf <https://en.wikipedia.org/wiki/Mordor> .
+
+tkg:Frodo_Baggins a tkg-onto:Character ;
+    tkg-prop:memberOf tkg:Fellowship_of_the_Ring ;
+    tkg-prop:race "Hobbit"@en ;
+    tkg-prop:wields tkg:Sting ;
+    schema:birthDate "TA 2968"^^xsd:string ;
+    schema:description "Hobbit Ring-bearer who destroyed the One Ring"@en ;
+    schema:gender "Male"@en ;
+    schema:mainEntityOfPage tolkien-gateway:Frodo_Baggins ;
+    schema:name "Frodo Baggins"@en ;
+    schema:parent tkg:Drogo_Baggins ;
+    schema:relatedLink tkg:Bilbo_Baggins,
+        tkg:Fellowship_of_the_Ring,
+        tkg:Mount_Doom,
+        tkg:Samwise_Gamgee,
+        tkg:The_One_Ring,
+        tkg:The_Shire .
+
+tkg:Fellowship_of_the_Ring a schema:Organization ;
+    schema:description "Company formed to protect Frodo on his quest to destroy the One Ring"@en ;
+    schema:member tkg:Aragorn,
+        tkg:Boromir,
+        tkg:Frodo_Baggins,
+        tkg:Gandalf,
+        tkg:Gimli,
+        tkg:Legolas,
+        tkg:Meriadoc_Brandybuck,
+        tkg:Peregrin_Took,
+        tkg:Samwise_Gamgee ;
+    schema:name "Fellowship of the Ring"@en .
+

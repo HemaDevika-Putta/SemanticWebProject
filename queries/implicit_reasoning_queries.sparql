@@ -1,0 +1,280 @@
+# SPARQL Queries for Implicit Facts and Reasoning
+# Tolkien Gateway Knowledge Graph - Semantic Web Project
+# These queries demonstrate implicit knowledge retrieval without a reasoning engine
+
+# =============================================================================
+# Query 1: Retrieve all classes of an entity including inherited superclasses
+# Uses SPARQL property paths with rdfs:subClassOf to traverse class hierarchy
+# =============================================================================
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX tkg: <http://tolkien-kg.org/resource/>
+PREFIX tkg-onto: <http://tolkien-kg.org/ontology/>
+
+# Query 1a: All direct and inherited classes for Aragorn
+SELECT DISTINCT ?class ?classLabel WHERE {
+    # Get direct types of Aragorn
+    tkg:Aragorn rdf:type ?directType .
+    
+    # Use property path to get all superclasses (transitive closure)
+    ?directType rdfs:subClassOf* ?class .
+    
+    # Get human-readable labels
+    OPTIONAL { ?class rdfs:label ?classLabel }
+}
+ORDER BY ?class
+
+---
+
+# Query 1b: Enhanced version with class hierarchy depth
+SELECT DISTINCT ?class ?classLabel ?depth WHERE {
+    tkg:Aragorn rdf:type ?directType .
+    
+    # Use property path with counting to show hierarchy depth
+    {
+        SELECT ?class (COUNT(?intermediate) AS ?depth) WHERE {
+            tkg:Aragorn rdf:type ?directType .
+            ?directType rdfs:subClassOf* ?intermediate .
+            ?intermediate rdfs:subClassOf* ?class .
+        }
+        GROUP BY ?class
+    }
+    
+    OPTIONAL { ?class rdfs:label ?classLabel }
+}
+ORDER BY ?depth ?class
+
+---
+
+# =============================================================================
+# Query 2: All relations (incoming and outgoing) considering owl:sameAs
+# Demonstrates implicit knowledge through entity equivalence
+# =============================================================================
+
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+# Query 2a: All outgoing relations from Aragorn and equivalent entities
+SELECT DISTINCT ?property ?value ?valueLabel WHERE {
+    # Find all entities equivalent to Aragorn via owl:sameAs (bidirectional)
+    {
+        BIND(tkg:Aragorn AS ?entity)
+    } UNION {
+        tkg:Aragorn owl:sameAs ?entity .
+    } UNION {
+        ?entity owl:sameAs tkg:Aragorn .
+    }
+    
+    # Get all outgoing properties from equivalent entities
+    ?entity ?property ?value .
+    
+    # Filter out owl:sameAs to avoid circular references
+    FILTER(?property != owl:sameAs)
+    
+    # Get labels for values if available
+    OPTIONAL { ?value rdfs:label ?valueLabel }
+    OPTIONAL { ?value schema:name ?valueLabel }
+}
+ORDER BY ?property
+
+---
+
+# Query 2b: All incoming relations to Aragorn and equivalent entities
+SELECT DISTINCT ?subject ?subjectLabel ?property WHERE {
+    # Find all entities equivalent to Aragorn
+    {
+        BIND(tkg:Aragorn AS ?entity)
+    } UNION {
+        tkg:Aragorn owl:sameAs ?entity .
+    } UNION {
+        ?entity owl:sameAs tkg:Aragorn .
+    }
+    
+    # Get all incoming properties to equivalent entities
+    ?subject ?property ?entity .
+    
+    # Filter out owl:sameAs
+    FILTER(?property != owl:sameAs)
+    
+    # Get labels for subjects
+    OPTIONAL { ?subject rdfs:label ?subjectLabel }
+    OPTIONAL { ?subject schema:name ?subjectLabel }
+}
+ORDER BY ?property
+
+---
+
+# Query 2c: Combined bidirectional relations with owl:sameAs reasoning
+SELECT DISTINCT ?relatedEntity ?relationLabel ?direction ?property WHERE {
+    # Find all equivalent entities to Aragorn
+    {
+        BIND(tkg:Aragorn AS ?aragornEquiv)
+    } UNION {
+        { tkg:Aragorn owl:sameAs ?aragornEquiv } UNION { ?aragornEquiv owl:sameAs tkg:Aragorn }
+    }
+    
+    # Outgoing relations
+    {
+        ?aragornEquiv ?property ?relatedEntity .
+        BIND("outgoing" AS ?direction)
+        FILTER(?property != owl:sameAs)
+    }
+    UNION
+    # Incoming relations  
+    {
+        ?relatedEntity ?property ?aragornEquiv .
+        BIND("incoming" AS ?direction)
+        FILTER(?property != owl:sameAs)
+    }
+    
+    # Get human-readable relation labels
+    OPTIONAL { ?property rdfs:label ?relationLabel }
+    
+    # Get entity labels
+    OPTIONAL { ?relatedEntity rdfs:label ?entityLabel }
+    OPTIONAL { ?relatedEntity schema:name ?entityLabel }
+}
+ORDER BY ?direction ?property
+
+---
+
+# =============================================================================
+# Query 3: Advanced implicit reasoning - Transitive relationships
+# Demonstrates family relationships through property paths
+# =============================================================================
+
+# Query 3a: All ancestors of Aragorn (transitive parentage)
+SELECT DISTINCT ?ancestor ?ancestorName ?generation WHERE {
+    # Use property path for transitive parent relationships
+    tkg:Aragorn schema:parent+ ?ancestor .
+    
+    # Calculate generation distance
+    {
+        SELECT ?ancestor (COUNT(?intermediate) AS ?generation) WHERE {
+            tkg:Aragorn schema:parent+ ?intermediate .
+            ?intermediate schema:parent* ?ancestor .
+        }
+        GROUP BY ?ancestor
+    }
+    
+    OPTIONAL { ?ancestor schema:name ?ancestorName }
+}
+ORDER BY ?generation
+
+---
+
+# Query 3b: All descendants of Elrond (including through marriage)
+SELECT DISTINCT ?descendant ?descendantName ?relationshipType WHERE {
+    {
+        # Direct descendants
+        tkg:Elrond schema:children+ ?descendant .
+        BIND("direct_descendant" AS ?relationshipType)
+    }
+    UNION
+    {
+        # Descendants through marriage (children's spouses and their descendants)
+        tkg:Elrond schema:children ?child .
+        ?child schema:spouse ?spouse .
+        ?spouse schema:children* ?descendant .
+        BIND("descendant_by_marriage" AS ?relationshipType)
+    }
+    
+    OPTIONAL { ?descendant schema:name ?descendantName }
+}
+ORDER BY ?relationshipType ?descendantName
+
+---
+
+# =============================================================================
+# Query 4: Implicit knowledge through schema.org inheritance
+# Demonstrates how Schema.org properties provide implicit semantics
+# =============================================================================
+
+# Query 4a: All creative works related to Aragorn (books, adaptations, etc.)
+SELECT DISTINCT ?work ?workName ?workType ?relationship WHERE {
+    # Find works that mention or feature Aragorn
+    {
+        ?work schema:about tkg:Aragorn .
+        ?work rdf:type ?workType .
+        BIND("subject_of" AS ?relationship)
+    }
+    UNION
+    {
+        ?work schema:character tkg:Aragorn .
+        ?work rdf:type ?workType .
+        BIND("character_in" AS ?relationship)
+    }
+    UNION
+    {
+        tkg:Aragorn schema:mainEntityOfPage ?work .
+        ?work rdf:type ?workType .
+        BIND("main_entity_of" AS ?relationship)
+    }
+    
+    # Filter for creative work types (implicit through Schema.org hierarchy)
+    FILTER(?workType = schema:Book || ?workType = schema:Movie || 
+           ?workType = schema:CreativeWork || ?workType = tkg-onto:Adaptation)
+    
+    OPTIONAL { ?work schema:name ?workName }
+}
+ORDER BY ?workType ?relationship
+
+---
+
+# =============================================================================
+# Query 5: Contextual implicit knowledge - Geographic and temporal reasoning
+# =============================================================================
+
+# Query 5a: All entities associated with Aragorn's realms and their locations
+SELECT DISTINCT ?entity ?entityName ?realm ?location ?associationType WHERE {
+    # Get Aragorn's ruled realms
+    tkg:Aragorn tkg-prop:rules ?realm .
+    
+    {
+        # Entities located in those realms
+        ?entity schema:location ?realm .
+        BIND("located_in_realm" AS ?associationType)
+    }
+    UNION
+    {
+        # Entities contained in places within the realm
+        ?place schema:containedInPlace ?realm .
+        ?entity schema:location ?place .
+        BIND("located_in_realm_subdivision" AS ?associationType)
+    }
+    UNION
+    {
+        # Characters associated with the realm
+        ?entity tkg-prop:realm ?realm .
+        BIND("belongs_to_realm" AS ?associationType)
+    }
+    
+    OPTIONAL { ?entity schema:name ?entityName }
+    OPTIONAL { ?realm schema:name ?realmName }
+}
+ORDER BY ?realm ?associationType
+
+---
+
+# =============================================================================
+# ACADEMIC EXPLANATION OF IMPLICIT REASONING
+# =============================================================================
+
+# These SPARQL queries demonstrate implicit knowledge retrieval through:
+# 
+# 1. **Property Paths (rdfs:subClassOf*)**: Enable traversal of class hierarchies 
+#    without materializing all inheritance relationships, providing implicit type 
+#    information through transitive closure operations.
+#
+# 2. **owl:sameAs Reasoning**: Queries explicitly handle entity equivalence by 
+#    including equivalent entities in relation retrieval, simulating reasoning 
+#    engine behavior through UNION patterns.
+#
+# 3. **Schema.org Semantics**: Leverage standardized vocabulary semantics where 
+#    properties like schema:parent+ provide implicit family tree traversal, and 
+#    schema:about implies subject-object relationships without explicit reasoning.
+#
+# 4. **Transitive Relationships**: Property paths (+ and *) enable discovery of 
+#    indirect relationships (ancestors, descendants) that are implicit in the data 
+#    structure but not explicitly stated as individual triples.

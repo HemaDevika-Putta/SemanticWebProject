@@ -1,0 +1,108 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tkg: <http://tolkien-kg.org/resource/> .
+
+tkg:Aragorn rdfs:label "Aragorn"@de,
+        "Aragorn"@en,
+        "Aragorn"@es,
+        "Aragorn"@fr,
+        "Aragorn"@it,
+        "Арагорн"@ru .
+
+tkg:Elrond rdfs:label "Elrond"@de,
+        "Elrond"@en,
+        "Elrond"@es,
+        "Elrond"@fr,
+        "Elrond"@it,
+        "Элронд"@ru .
+
+tkg:Frodo rdfs:label "Frodo"@de,
+        "Frodo"@en,
+        "Frodo"@es,
+        "Frodon"@fr,
+        "Frodo"@it,
+        "Фродо"@ru .
+
+tkg:Gandalf rdfs:label "Gandalf"@de,
+        "Gandalf"@en,
+        "Gandalf"@es,
+        "Gandalf"@fr,
+        "Gandalf"@it,
+        "Гэндальф"@ru .
+
+tkg:Gimli rdfs:label "Gimli"@de,
+        "Gimli"@en,
+        "Gimli"@es,
+        "Gimli"@fr,
+        "Gimli"@it,
+        "Гимли"@ru .
+
+tkg:Gondor rdfs:label "Gondor"@de,
+        "Gondor"@en,
+        "Gondor"@es,
+        "Gondor"@fr,
+        "Gondor"@it,
+        "Гондор"@ru .
+
+tkg:Legolas rdfs:label "Legolas"@de,
+        "Legolas"@en,
+        "Legolas"@es,
+        "Legolas"@fr,
+        "Legolas"@it,
+        "Леголас"@ru .
+
+tkg:Minas_Tirith rdfs:label "Minas Tirith"@de,
+        "Minas Tirith"@en,
+        "Minas Tirith"@es,
+        "Minas Tirith"@fr,
+        "Minas Tirith"@it,
+        "Минас Тирит"@ru .
+
+tkg:Mordor rdfs:label "Mordor"@de,
+        "Mordor"@en,
+        "Mordor"@es,
+        "Mordor"@fr,
+        "Mordor"@it,
+        "Мордор"@ru .
+
+tkg:One_Ring rdfs:label "Der Eine Ring"@de,
+        "One Ring"@en,
+        "Anillo Único"@es,
+        "Anneau unique"@fr,
+        "Anello del Potere"@it,
+        "Кольцо Всевластья"@ru .
+
+tkg:Rivendell rdfs:label "Bruchtal"@de,
+        "Rivendell"@en,
+        "Rivendel"@es,
+        "Fondcombe"@fr,
+        "Gran Burrone"@it,
+        "Ривенделл"@ru .
+
+tkg:Rohan rdfs:label "Rohan"@de,
+        "Rohan"@en,
+        "Rohan"@es,
+        "Rohan"@fr,
+        "Rohan"@it,
+        "Рохан"@ru .
+
+tkg:Shire rdfs:label "Das Auenland"@de,
+        "The Shire"@en,
+        "La Comarca"@es,
+        "La Comté"@fr,
+        "La Contea"@it,
+        "Шир"@ru .
+
+tkg:The_Hobbit rdfs:label "Der Hobbit"@de,
+        "The Hobbit"@en,
+        "El Hobbit"@es,
+        "Le Hobbit"@fr,
+        "Lo Hobbit"@it,
+        "Хоббит"@ru .
+
+tkg:The_Lord_of_the_Rings rdfs:label "Der Herr der Ringe"@de,
+        "The Lord of the Rings"@en,
+        "El Señor de los Anillos"@es,
+        "Le Seigneur des anneaux"@fr,
+        "Il Signore degli Anelli"@it,
+        "Властелин колец"@ru .
+
